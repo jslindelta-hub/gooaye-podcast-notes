@@ -20,7 +20,27 @@ pre{overflow-x:auto;max-width:100%}
  ul,ol{padding-left:20px}
  th,td{min-width:96px}
 }
-</style></head><body>
+
+/* Dark / light theme */
+:root{color-scheme:light}
+html[data-theme="dark"]{color-scheme:dark}
+#theme-toggle{position:fixed;top:14px;right:14px;z-index:999;padding:8px 14px;border-radius:999px;border:1px solid #b9cfe6;background:#eef4fb;color:#0b2e59;font-size:14px;font-weight:600;cursor:pointer;box-shadow:0 2px 8px rgba(11,46,89,.15)}
+#theme-toggle:hover{filter:brightness(.97)}
+html[data-theme="dark"] body{background:#0f1722;color:#dce6f2}
+html[data-theme="dark"] h1,html[data-theme="dark"] h2{color:#9fc6f2}
+html[data-theme="dark"] h2{border-bottom-color:#2f6fb3}
+html[data-theme="dark"] h3,html[data-theme="dark"] h4{color:#7fb0e6}
+html[data-theme="dark"] .meta,html[data-theme="dark"] .time{color:#93a7bd}
+html[data-theme="dark"] .box{background:#16283d;border-left-color:#4a90d9;color:#dce6f2}
+html[data-theme="dark"] .warn{background:#33270f;border-left-color:#d98a00;color:#f0e2c4}
+html[data-theme="dark"] th{background:#1b3350;color:#cfe4fb}
+html[data-theme="dark"] th,html[data-theme="dark"] td{border-color:#2c425c}
+html[data-theme="dark"] tr:nth-child(even) td{background:#142236}
+html[data-theme="dark"] a{color:#8fc1f5}
+html[data-theme="dark"] .card{border-color:#2c425c;background:#121f30}
+html[data-theme="dark"] #theme-toggle{background:#1b3350;color:#dceeff;border-color:#35597f;box-shadow:0 2px 8px rgba(0,0,0,.4)}
+@media (max-width:720px){#theme-toggle{top:10px;right:10px;padding:7px 12px;font-size:13px}}
+</style><script>(function(){try{var t=localStorage.getItem('gooaye-theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script></head><body><button id="theme-toggle" type="button" aria-label="切換深色或淺色主題">🌙 深色</button>
 <p><a href="index.html">← 回首頁</a></p><h1>EP719 | garmin run 21k 02:08:28</h1>
 <p><strong>跑完半馬後重讀巴菲特：厭倦停損，趁人道走廊把現金拉回 15–20%</strong></p>
 <p class="meta">Gooaye 股癌・2026-12-02・<a href="https://player.soundon.fm/p/954689a5-3096-43a4-a80b-7810b219cef3/episodes/e195a355-fec5-4ef8-a96d-f959a6277d93">原始節目</a></p>
@@ -164,4 +184,4 @@ pre{overflow-x:auto;max-width:100%}
 <h2>資料來源與聲明</h2>
 <ul><li><a href="https://player.soundon.fm/p/954689a5-3096-43a4-a80b-7810b219cef3/episodes/e195a355-fec5-4ef8-a96d-f959a6277d93">SoundOn：Gooaye 股癌 EP719 集數頁面（2026-12-02）</a></li><li><a href="https://tinboker.com/episode/Gooaye_157089f2dc88c28a">TinBoker：EP719 章節時間與重點整理（2026-12-02）（二手）</a></li><li><a href="https://vocus.cc/article/6b10d932fd897800012b2446">方格子 Realpha：EP719 聽後心得，含課表與盤勢筆記（2026-12-03）（二手）</a></li><li><a href="https://yasac.substack.com/p/ep719-garmin-run-21k-020828">呀沙係・引力：股癌自動筆記 EP719（2026-12-02）（二手）</a></li><li><a href="https://podsight.tw/gooaye/0719/">PodSight：股癌 EP0719 重點整理（2026-12-02）（二手）</a></li><li><a href="https://podcast.kkbox.com/sg/episode/H-tsBCsDqMi0zDJl9e">KKBOX Podcast：EP719 時長 50 分鐘（2026-12-02）</a></li><li><a href="https://www.schwab.wallst.com/schwab/Prospect/research/stocks/news.asp?symbol=NVDA&amp;doc=600-202612010500PRIMZONEFULLFEED9887521-1">GlobeNewswire／Schwab 轉載：NVIDIA Space Computing 與 Kyber Galaxy 公布（2026-12-01）</a></li><li><a href="https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/the-world-feels-a-little-poorer-today-anupam-kher-mourns-demise-of-sir-michael-caine-and-warren-buffett-shares-the-life-lessons-on-stress-and-giving-that-stayed-with-him/articleshow/136376448.cms">Times of India：巴菲特與米高肯恩同日過世報導（2026-12-02）（轉述）</a></li></ul>
 <h3>待查事項</h3><ul><li>（待查）未找到可核對的公開逐字稿，原句欄留空；節目原句與精確秒數需逐字稿或音檔轉錄補上。</li><li>（待查）太陽誘電被動元件缺料可能讓 ODM 斷線為二手筆記，未查公司公告核實。</li><li>（待查）中國連租用算力都受限、FCC 核准數量與 Starship 發射排程為節目轉述，未查官方文件核實。</li><li>（待查）舊世代 GPU 租用降價研調與馬斯克回文的原始出處與口徑未核實，僅依二手筆記整理。</li><li>（待查）現金 15–20% 與股票 80–100% 之間差額的資產配置未在筆記中說明。</li></ul>
-<p>本講義為產業學習整理，內容包含節目觀點、公開資料與整理者推估，不構成任何投資建議；公司地圖與追蹤清單不是買賣名單。</p></body></html>
+<p>本講義為產業學習整理，內容包含節目觀點、公開資料與整理者推估，不構成任何投資建議；公司地圖與追蹤清單不是買賣名單。</p><script>(function(){var b=document.getElementById('theme-toggle');function label(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀️ 淺色':'🌙 深色';b.setAttribute('aria-pressed',d?'true':'false');}label();b.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark';var n=d?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('gooaye-theme',n);}catch(e){}label();});})();</script></body></html>

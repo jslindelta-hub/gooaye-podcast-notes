@@ -20,7 +20,27 @@ pre{overflow-x:auto;max-width:100%}
  ul,ol{padding-left:20px}
  th,td{min-width:96px}
 }
-</style></head><body>
+
+/* Dark / light theme */
+:root{color-scheme:light}
+html[data-theme="dark"]{color-scheme:dark}
+#theme-toggle{position:fixed;top:14px;right:14px;z-index:999;padding:8px 14px;border-radius:999px;border:1px solid #b9cfe6;background:#eef4fb;color:#0b2e59;font-size:14px;font-weight:600;cursor:pointer;box-shadow:0 2px 8px rgba(11,46,89,.15)}
+#theme-toggle:hover{filter:brightness(.97)}
+html[data-theme="dark"] body{background:#0f1722;color:#dce6f2}
+html[data-theme="dark"] h1,html[data-theme="dark"] h2{color:#9fc6f2}
+html[data-theme="dark"] h2{border-bottom-color:#2f6fb3}
+html[data-theme="dark"] h3,html[data-theme="dark"] h4{color:#7fb0e6}
+html[data-theme="dark"] .meta,html[data-theme="dark"] .time{color:#93a7bd}
+html[data-theme="dark"] .box{background:#16283d;border-left-color:#4a90d9;color:#dce6f2}
+html[data-theme="dark"] .warn{background:#33270f;border-left-color:#d98a00;color:#f0e2c4}
+html[data-theme="dark"] th{background:#1b3350;color:#cfe4fb}
+html[data-theme="dark"] th,html[data-theme="dark"] td{border-color:#2c425c}
+html[data-theme="dark"] tr:nth-child(even) td{background:#142236}
+html[data-theme="dark"] a{color:#8fc1f5}
+html[data-theme="dark"] .card{border-color:#2c425c;background:#121f30}
+html[data-theme="dark"] #theme-toggle{background:#1b3350;color:#dceeff;border-color:#35597f;box-shadow:0 2px 8px rgba(0,0,0,.4)}
+@media (max-width:720px){#theme-toggle{top:10px;right:10px;padding:7px 12px;font-size:13px}}
+</style><script>(function(){try{var t=localStorage.getItem('gooaye-theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script></head><body><button id="theme-toggle" type="button" aria-label="切換深色或淺色主題">🌙 深色</button>
 <p><a href="index.html">← 回首頁</a></p><h1>EP715 | 🥐</h1>
 <p><strong>後老黃時代先守淨值：AI 不是沒了，而是 FOMO 退潮、訂單延後</strong></p>
 <p class="meta">Gooaye 股癌・2026-11-18・<a href="https://player.soundon.fm/p/954689a5-3096-43a4-a80b-7810b219cef3/episodes/6e0d7037-eff5-4cc1-917e-dc43ef5dedbc">原始節目</a></p>
@@ -192,4 +212,4 @@ pre{overflow-x:auto;max-width:100%}
 <h2>資料來源與聲明</h2>
 <ul><li><a href="https://player.soundon.fm/p/954689a5-3096-43a4-a80b-7810b219cef3/episodes/6e0d7037-eff5-4cc1-917e-dc43ef5dedbc">SoundOn：Gooaye 股癌 EP715 | 🥐 集數頁面（2026-11-18）</a></li><li><a href="https://vocus.cc/article/6afd812afd897800019b2559">方格子癌粉：2026-11-18 股癌 EP715 逐字稿（2026-12-02 更新）（二手）</a></li><li><a href="https://nvidianews.nvidia.com/_gallery/download_pdf/6afcc55b3d633299c104d103/">NVIDIA Newsroom：2027 會計年度第三季財報新聞稿（2026-11-17）</a></li><li><a href="https://news.cnyes.com/news/id/6672045">鉅亨網：SemiAnalysis 報告解析，AI 加速器預測下修（2026-11）（二手）</a></li><li><a href="https://www.tradingview.com/news/cnbctv:e5bf5857e094b:0/">TradingView／CNBC TV18：NVIDIA 第三季財報與董事會表態（2026-11-17）（二手）</a></li><li><a href="https://www.nasdaq.com/articles/nvidia-3-key-takeaways-long-term-investors">Nasdaq：NVIDIA 三大重點，含 buyback 授權（2026-11）（二手）</a></li></ul>
 <h3>待查事項</h3><ul><li>SemiAnalysis 原始報告為付費內容，未取得原文；1.6 兆美元下修的年度拆分來自鉅亨網等媒體整理（二手），模型假設細節待查（待查）。</li><li>黃仁勳公開信原文與「深喉嚨是貝森特、Rubio」的說法僅見節目轉述，未查得原始出處（待查）。</li><li>Druckenmiller 演講原文未查得，「守淨值」為節目轉述其意思（待查）。</li><li>台股當天低點 39,300 多點與營業員轉述的爆倉程度未另行核對行情資料（待查）。</li><li>前一集衛星論述僅由本集提及，未查得 EP714 逐字稿核對，跨集連線因此留空（待查）。</li></ul>
-<p>本講義為產業學習整理，內容包含節目觀點、公開資料與整理者推估，不構成任何投資建議；公司地圖與追蹤清單不是買賣名單。</p></body></html>
+<p>本講義為產業學習整理，內容包含節目觀點、公開資料與整理者推估，不構成任何投資建議；公司地圖與追蹤清單不是買賣名單。</p><script>(function(){var b=document.getElementById('theme-toggle');function label(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀️ 淺色':'🌙 深色';b.setAttribute('aria-pressed',d?'true':'false');}label();b.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark';var n=d?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('gooaye-theme',n);}catch(e){}label();});})();</script></body></html>
