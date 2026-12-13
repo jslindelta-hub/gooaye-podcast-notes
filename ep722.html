@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EP722 | 🦦（初版）｜Gooaye 股癌重點講義</title><style>body{font-family:-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif;max-width:860px;margin:0 auto;padding:24px 18px 60px;color:#1a2a3a;line-height:1.75;background:#fff}h1{color:#0b2e59;font-size:28px;line-height:1.35}h2{color:#0b2e59;border-bottom:3px solid #0b2e59;padding-bottom:6px;margin-top:42px}h3{color:#14508c;margin-top:28px}h4{color:#14508c}.meta{color:#667}.box{background:#eef4fb;border-left:4px solid #14508c;padding:12px 16px;margin:12px 0;border-radius:6px}.warn{background:#fff4e5;border-left:4px solid #d98a00;padding:12px 16px;margin:12px 0}table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}th{background:#e8f0f9;color:#0b2e59;text-align:left}th,td{border:1px solid #d5e0ec;padding:8px 10px;vertical-align:top}tr:nth-child(even) td{background:#f7fafd}a{color:#14508c}.time{color:#667;font-size:14px}ul{padding-left:22px}li{margin:6px 0}.card{border:1px solid #d5e0ec;border-radius:10px;padding:16px;margin:14px 0}.card a{font-size:20px;font-weight:700;text-decoration:none}
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EP722 | 🦦｜Gooaye 股癌重點講義</title><style>body{font-family:-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif;max-width:860px;margin:0 auto;padding:24px 18px 60px;color:#1a2a3a;line-height:1.75;background:#fff}h1{color:#0b2e59;font-size:28px;line-height:1.35}h2{color:#0b2e59;border-bottom:3px solid #0b2e59;padding-bottom:6px;margin-top:42px}h3{color:#14508c;margin-top:28px}h4{color:#14508c}.meta{color:#667}.box{background:#eef4fb;border-left:4px solid #14508c;padding:12px 16px;margin:12px 0;border-radius:6px}.warn{background:#fff4e5;border-left:4px solid #d98a00;padding:12px 16px;margin:12px 0}table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}th{background:#e8f0f9;color:#0b2e59;text-align:left}th,td{border:1px solid #d5e0ec;padding:8px 10px;vertical-align:top}tr:nth-child(even) td{background:#f7fafd}a{color:#14508c}.time{color:#667;font-size:14px}ul{padding-left:22px}li{margin:6px 0}.card{border:1px solid #d5e0ec;border-radius:10px;padding:16px;margin:14px 0}.card a{font-size:20px;font-weight:700;text-decoration:none}
 /* RWD responsive layout */
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -10,22 +10,24 @@ pre{overflow-x:auto;max-width:100%}
  body{padding:18px 14px 48px;font-size:16px;line-height:1.7}
  h1{font-size:23px}h2{font-size:20px;margin-top:32px}h3{font-size:17px;margin-top:22px}
  .box,.warn,.card{padding:12px}
- table{display:block;width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:14px}
- th,td{padding:7px 8px;min-width:110px}
+ table,tbody,tr,td{display:block;width:100%}
+ table{border:0;font-size:14px}
+ tr{border:1px solid #d5e0ec;border-radius:10px;padding:6px 10px;margin:0 0 12px;background:#fff}
+ tr:first-child{display:none}
+ td{border:0;border-bottom:1px solid #e6eef7;padding:7px 2px;min-width:0}
+ td:last-child{border-bottom:0}
+ td::before{content:attr(data-label);display:block;font-weight:700;color:#0b2e59;font-size:13px;margin-bottom:2px}
  .card a{font-size:18px}
 }
 @media (max-width:420px){
  body{padding:14px 12px 40px}
  h1{font-size:21px}h2{font-size:19px}
  ul,ol{padding-left:20px}
- th,td{min-width:96px}
 }
-
 /* Dark / light theme */
 :root{color-scheme:light}
 html[data-theme="dark"]{color-scheme:dark}
 #theme-toggle{position:fixed;top:14px;right:14px;z-index:999;padding:8px 14px;border-radius:999px;border:1px solid #b9cfe6;background:#eef4fb;color:#0b2e59;font-size:14px;font-weight:600;cursor:pointer;box-shadow:0 2px 8px rgba(11,46,89,.15)}
-#theme-toggle:hover{filter:brightness(.97)}
 html[data-theme="dark"] body{background:#0f1722;color:#dce6f2}
 html[data-theme="dark"] h1,html[data-theme="dark"] h2{color:#9fc6f2}
 html[data-theme="dark"] h2{border-bottom-color:#2f6fb3}
@@ -38,182 +40,200 @@ html[data-theme="dark"] th,html[data-theme="dark"] td{border-color:#2c425c}
 html[data-theme="dark"] tr:nth-child(even) td{background:#142236}
 html[data-theme="dark"] a{color:#8fc1f5}
 html[data-theme="dark"] .card{border-color:#2c425c;background:#121f30}
-html[data-theme="dark"] #theme-toggle{background:#1b3350;color:#dceeff;border-color:#35597f;box-shadow:0 2px 8px rgba(0,0,0,.4)}
-@media (max-width:720px){#theme-toggle{top:10px;right:10px;padding:7px 12px;font-size:13px}}
+html[data-theme="dark"] #theme-toggle{background:#1b3350;color:#dceeff;border-color:#35597f}
+@media (max-width:720px){
+ #theme-toggle{top:10px;right:10px;padding:7px 12px;font-size:13px}
+ html[data-theme="dark"] tr{background:#121f30;border-color:#2c425c}
+ html[data-theme="dark"] td{border-bottom-color:#2c425c;background:transparent}
+ html[data-theme="dark"] td::before{color:#9fc6f2}
+}
+@media print{
+ #theme-toggle{display:none!important}
+ html[data-theme="dark"] body{background:#fff!important;color:#1a2a3a!important}
+ html[data-theme="dark"] h1,html[data-theme="dark"] h2{color:#0b2e59!important}
+ html[data-theme="dark"] h3,html[data-theme="dark"] h4{color:#14508c!important}
+ html[data-theme="dark"] .box{background:#eef4fb!important;color:#1a2a3a!important}
+ html[data-theme="dark"] th{background:#e8f0f9!important;color:#0b2e59!important}
+ html[data-theme="dark"] td,html[data-theme="dark"] tr{background:#fff!important;color:#1a2a3a!important}
+ html[data-theme="dark"] a{color:#14508c!important}
+}
 </style><script>(function(){try{var t=localStorage.getItem('gooaye-theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script></head><body><button id="theme-toggle" type="button" aria-label="切換深色或淺色主題">🌙 深色</button>
-<p><a href="index.html">← 回首頁</a></p><h1>EP722 | 🦦（初版）</h1>
-<p><strong>回檔十幾％仍小部位做多：奇點信仰、Neo Cloud 融資斷鏈與注意力經濟</strong></p>
+<p><a href="index.html">← 回首頁</a></p><h1>EP722 | 🦦</h1>
+<p><strong>季線下不做空：記憶體漲滿、Neo Cloud 融資斷鏈與零組件砍單，考驗 AI 信仰的部位管理</strong></p>
 <p class="meta">Gooaye 股癌・2026-12-12・<a href="https://player.soundon.fm/p/954689a5-3096-43a4-a80b-7810b219cef3/episodes/8787d9d0-f781-4f17-8260-a4db2c62a89f">原始節目</a></p>
-<div class="box"><strong>一句話結論：</strong>市場自高點回檔十幾％、季線壓頭，謝孟恭依線型本應做空卻選擇縮小多單部位，理由是若真處於 AI 奇點，新突破隨時可能把市場拉上去。Nscale 融資受阻被解讀為 Neo Cloud 優勝劣汰而非需求消失，高階算力仍緊、土地電力許可才是短料；同時他提醒 AI 助理要最小授權、半自動使用，保護注意力與資安。</div>
+<div class="box"><strong>一句話結論：</strong>EP722 在一波十幾趴回檔中，主持人選擇縮小多方、不上空單，理由是 AI 模型一兩個月換手、隨時可能出現新催化，做多像多拿一張選擇權，波動就是權利金。產業面則分層看：Nscale 融資問題對巨頭未必是壞事、對供應鏈議價卻是逆風；輝達東南亞只租不賣要看資產掛在哪；CSP 砍的是零組件而非機櫃台數。下週觀察 Fed 重啟 RMP 能否帶動反攻，Broadcom 財報再好也被壓回，提醒基本面與短期報酬可以錯位。</div>
 <h2>本集導讀</h2>
-<p>開場先談這波自高點回檔十幾％、反彈又遇季線壓頭的痛感。他舉在雲端服務商工作的朋友為例，從高點虧掉的金額不吃不喝要工作約十年才賺得回；自己週五一天的帳面損失也約等於八年收入。他的結論不是叫人麻木，而是資產愈大、單日震盪的絕對金額必然愈大，現在的痛只是小痛，維持心情才是長期留在場上的前提；照形態本應上空單，他卻完全沒做，改以小部位多單扛波動。 <span class="time">（0–5 分）</span></p>
-<p>接著談修正的成本面與政治面。其一是 AI 採購中記憶體已占三成多、巨頭三四成錢花在記憶體上，零組件漲到滿，融資利率與報酬率被重新檢視，原本溫和的投資節奏被迫停下來休息；公開研究亦估 2026 年記憶體約占超大規模業者資料中心投資三成。其二是民主黨勝選後宣稱改革資料中心，他擔心拿掉 AI 動能後實質 GDP 成長跌至 1％以下。他也說明往後少分享績效部位，避免被放大討論。 <span class="time">（5–9 分）</span></p>
-<p>話題轉到 Meta 的 AI 服務 Muse 在台灣開放的實測。他覺得它像任勞任怨的小助理，虛擬替身展現開放心態，但對 Meta 信任度不高，平台詐騙留言擋不乾淨就是警訊，建議最小授權逐步開放。許多人用機器人洗留言，個人用惹人厭、品牌用嚴重傷形象；他自述討厭電話強行打斷注意力，欣賞 Muse 把通知放在另一層，預測 AI 代理氾濫後，保護注意力的需求會迅速被大眾意識到。 <span class="time">（9–14 分）</span></p>
-<p>正確姿勢是半自動而非全自動。Muse 能訂餐廳、批量退訂電子報，增進效率是真的；但 AI 到底怎麼賺錢，對大企業都還是未知數，不必被別人的用法製造焦慮，更不要陷入自動變現的 FOMO。他建議一個口令一個動作、固定事項才授權自動處理，因為未來會有針對機器人的詐騙：網頁藏給機器人看的惡意指令，藉漏洞拐走資料或錢財，這點要非常小心。 <span class="time">（14–17 分）</span></p>
-<p>接著處理上週五大跌的產業面。Neo Cloud 業者 Nscale 融資出問題、建置中的資料中心可能無法完成，伺服器供應商 Dell、散熱的 Vertiv、用 Caterpillar 設備者一起摔，市場怕這是泡沫破裂、有 一家就有一百家。他卻引馬斯克說法：高階算力配好網通與大叢集仍在漲價，降價的是五千卡以下低階算力；倒下的業者釋放土地、電力與許可證這類短料中的短料給巨頭接手，對巨頭甚至是利多，只是供應鏈少了搶產品的買家、議價力變弱。 <span class="time">（17–21 分）</span></p>
-<p>再談 NVIDIA 與供應鏈情報。NVIDIA 為在國會過關，東南亞生意改只租不賣、自己當租賃房審查終端消費者；他最在意機子掛在誰帳上，若掛公司本體，租賃生意的財務架構、毛利率與估值都要重算，好在東南亞算力最多約兩成、主要還在美國本土，影響有限，整體偏宣示。供應鏈方面，CSP 確實砍單，但整機櫃預測台數不變、只有部分零組件下修，可能與過去買多、double booking，以及中國算力被封後零組件可互接有關；黃仁勳事件只是催化劑，現在是戰場整理階段。 <span class="time">（21–28 分）</span></p>
-<p>下週他看聯準會重啟儲備管理購買、買短債放流動性的反應。規模不大，但像莊家釋出要做多、要救的訊號，可能帶動市場反攻；Broadcom 財報開得非常好、甚至超過預期，股價卻盤整半年、漲了就被壓回，顯示基本面分析短期不一定帶來報酬。聯準會表態正對著市場最怕的融資與流動性疑慮對症下藥，若市場完全沒反應，他會滿害怕。 <span class="time">（28–30 分）</span></p>
-<p>其後進入長段聽眾問答，含生日與車禍後的感情調適、玩笑題、生日新婚求婚祝福、跑步呼吸與心率、夫妻磨合、捐款方式等生活題。他喜歡聽眾互相支持的氛圍，跑步以鼻吸、停頓再吐氣壓低心跳、跑一天休一天，捐款習慣直接捐不想辦活動被討論。這段與產業主軸無關，但呈現節目社群功能：先接住情緒，再談投資紀律。 <span class="time">（30–47 分）</span></p>
-<p>最後一位聽眾中短期題材交易屢戰屢敗，買台光電一週曾噴三成、最後吐回。他建議若每次都判斷錯就跟自己對坐、逆向思考；能識別衛星題材與能執行好是兩回事，季線壓頭要給尊重，一般壓力很真實、支撐是假的。他自認不喜歡短線搶反彈、要賺大錢不要賺高周轉，並以打網球比喻復盤都懂但手腳跟不上，短線講天賦，有人適合當教練不適合當選手。 <span class="time">（47–52 分）</span></p>
+<p>開場先談這波回檔的心情。主持人說自己不太舒服，但因早有心理準備——指數在季線之下、反彈上不去，先當空方格局看待——整體調整還算得宜，禮拜五閃不掉、硬吃十幾趴回檔。他舉在 CSP 工作的朋友從高點回吐十年收入，自己單日跌幅也要約八年收入才賺得回，藉此說明資產越大、單日震盪越像好幾年年薪，維持心情與 SAN 值才是長期投資最難的一課。 <span class="time">（0–7 分）</span></p>
+<p>接著他解釋為何不上空單：若現在真是技術奇點，AI 模型每一兩個月換手領先，隨時可能冒出新突破把市場往上帶，做多像額外拿一張選擇權，權利金就是要扛的波動；要賺的是往上幾百倍，不是做空幾十趴。即使反彈碰季線再破底，他也傾向少上空單、縮小多方硬扛。同時他說未來會少分享個人淨值與部位，避免好消息被放大、引來爭議與流量。 <span class="time">（7–10 分）</span></p>
+<p>中段轉談 Muse 在台灣開放的試用心得。他肯定虛擬替身與生活助理功能，如訂餐廳、批量退訂電子報，但提醒 AI agent 權限要最小可行、逐步開放，防範藏在信件裡人眼看不見、機器人讀得到的釣魚指令。他也批評品牌用機器人洗留言損害形象，並延伸到注意力經濟：電話與通訊軟體不該讓任何人直接侵犯眼睛，未來尊重注意力的產品有機會勝出；AI 先當半自動助理即可。 <span class="time">（10–17 分）</span></p>
+<p>產業主菜先講 Nscale 事件。這家 Neo Cloud 傳出融資問題、建置中的資料中心可能無法完成，伺服器供應商 Dell、散熱的 Vertiv 與 Caterpillar 連動下跌，禮拜五很大一部分在摔這個。主持人不往最悲觀看：依馬斯克說法，高階算力搭配好網通與高速互聯仍在漲價，降價的是五千卡以下、互聯較差者；Neo Cloud 倒下，巨頭可接手許可、土地與電力這些瓶頸中的瓶頸。 <span class="time">（17–21 分）</span></p>
+<p>再談輝達因應美國國會審查，東南亞生意改成只租不賣、自己當租賃方審查終端使用者。主持人最在意資產掛在哪：了解後應該掛在輝達本體，若如此租賃與賣斷的財務架構、毛利率與估值都要重做，也可能另設子公司包裝。他認為此舉偏宣示，賣給一般企業本來就難追蹤最終流向；東南亞算力最多約兩成、絕大多數建置在美國本土，影響有限但值得追蹤細節。 <span class="time">（21–24 分）</span></p>
+<p>供應鏈消息則是 CSP 確實砍單，但機櫃 forecast 台數不變，下修的是某些零組件。樂觀解讀是過去 FOMO 搶料造成 double booking，加上中國算力被封後有庫存可接手，不必再備那麼多料。他說黃仁勳事件只是催化劑、不是主因，記憶體毛利八九十趴本就不可持續；晶片、後段封裝與載板未見調整，零組件股已跌到便宜位置，他自己避開明確受衝擊項目。 <span class="time">（24–28 分）</span></p>
+<p>下週觀察點是 Fed 重啟 RMP（準備金管理購債），規模不大但買短債釋放流動性，正對市場最怕的融資與流動性疑慮，像國安基金護盤的訊號，期待帶動反攻、沒反應就令人擔心。他以 Broadcom 為例：財報非常好、符合甚至超過預期，股價卻盤整半年、漲了又被壓回，顯示現階段基本面分析不一定換得到報酬；自己美股自七月後未創新高，台股則持續創高。 <span class="time">（28–30 分）</span></p>
+<p>QA 部分從感情、跑步、夫妻磨合談到投資心態。投資題有兩題最值得記：一是鼓勵長輩定期定額 0050、VT，不要道聽塗說亂買新 ETF，若想參與可五成保守、五成風險投資；二是中短期題材交易屢屢失敗的聽眾，衛星族群與台光電一週噴三成卻吐回，主持人提醒季線壓頭要尊重、壓力是真的支撐是假的，識別題材與執行紀律是兩件事，有些人適合當教練而非選手。 <span class="time">（30–52 分）</span></p>
 <h2>大盤觀點</h2>
 <p><strong>立場：</strong>謹慎</p>
-<p>立場是謹慎偏多、縮小部位而非放空。照線型形態理論上該上空單，身邊量化朋友也這麼做，但他完全沒做：若真處於 Singularity，模型每一兩個月換手領先、新突破隨時出現，做多像多拿一張往上的選擇權，權利金是扛波動；他要的是往上幾百倍而非做空的幾十％。前提是反彈到季線不能再破底，否則才考慮照 2022 年方式規劃。下週關鍵驗證是聯準會買短債的流動性訊號市場買不買單。</p>
+<p>主持人短線把季線之下、反彈無力視為空方格局，接受回檔並縮小多方部位，但因相信 AI 奇點隨時可能出現新催化，選擇不上空單、繼續站在多方。下週關鍵是 Fed 重啟 RMP 釋放流動性能否帶動反攻；若連對症下藥的訊號都沒反應，盤勢將更令人擔心。前提是機櫃需求未被砍、巨頭仍能吸收倒下 Neo Cloud 的土地電力與算力。</p>
 <h2>重點整理</h2>
-<div class="box"><strong>不上空單，改縮小多單</strong><br>季線壓頭、回檔十幾％，線型偏空，但奇點情境下突破隨時可能發生，做空賠率不划算；用部位大小而非方向表達謹慎。</div>
-<div class="box"><strong>記憶體占 AI 採購三成多</strong><br>零組件漲滿使巨頭資本支出報酬率被質疑，修正不只是情緒，而是成本結構失衡；公開研究估 2026 年記憶體約占資料中心投資三成、2027 年升至約 36％。</div>
-<div class="box"><strong>Nscale 斷鏈是優勝劣汰</strong><br>融資受阻、園區停工拖累 Dell 等供應鏈；但高階算力仍漲價，倒下者釋放土地、電力、許可證給巨頭，供應商則因買家變少而議價力下降。</div>
-<div class="box"><strong>NVIDIA 只租不賣看資產掛哪</strong><br>保留所有權以審查終端消費者；東南亞占比最多約兩成影響有限，關鍵是租賃資產若掛 NVIDIA 本體，毛利率與估值口徑要重算。</div>
-<div class="box"><strong>CSP 砍零組件、機櫃台數不變</strong><br>推測過去買多與中國需求消失後零組件可互接；黃仁勳事件是催化劑而非主因，現在是戰場整理階段。</div>
-<div class="box"><strong>AI 助理最小授權、半自動</strong><br>防範針對機器人的隱形指令詐騙；品牌用機器人洗留言傷形象；注意力保護將成新需求，效率提升是真、自動變現是未知。</div>
-<h2>主題一：回檔中的部位紀律——奇點信仰與季線壓力</h2>
-<h3>關鍵詞導讀</h3><table><tr><th>關鍵詞</th><th>分類</th><th>一句話</th></tr><tr><td>Singularity（奇點）</td><td>商業模式／產業指標</td><td>AI 帶來劇烈轉折的起點，模型領先地位每一兩個月換手，突破難以預測時點。</td></tr><tr><td>季線壓頭</td><td>產品／架構</td><td>股價反彈到約一季均線附近遇壓，壓力被視為比支撐更真實的技術訊號。</td></tr><tr><td>部位大小</td><td>財務口徑</td><td>用倉位而非方向表達信心，縮小多單是謹慎、不是翻空。</td></tr><tr><td>記憶體成本占比</td><td>商業模式／產業指標</td><td>記憶體占 AI 採購的比重，本集稱三成多，牽動報酬率質疑。</td></tr><tr><td>跟自己對坐</td><td>商業模式／產業指標</td><td>若判斷系統性做錯，逆向操作自己的直覺，先驗證錯誤是否穩定。</td></tr></table>
-<h3>從成本失衡到部位調整的傳導鏈</h3><ul>
-<li style="margin-left:0px">零組件漲滿：記憶體占 AI 採購三成多</li>
-<li style="margin-left:24px">巨頭資本支出報酬率被質疑、融資利率受檢視</li>
-<li style="margin-left:48px">市場修正十幾％、季線壓頭，線型偏空</li>
-<li style="margin-left:72px">奇點信仰下不放空，改縮小多單扛波動</li>
+<div class="box"><strong>季線下當空方市，卻不上空單</strong><br>反彈上不去先接受回檔，但奇點信仰下新催化隨時出現，做多像多拿選擇權、波動是權利金，因此只縮小部位硬扛，不追做空幾十趴。</div>
+<div class="box"><strong>記憶體吃掉三成以上 AI 採購</strong><br>巨頭三四成錢花在記憶體、零組件漲到滿，市場重估融資利率與報酬率；記憶體毛利八九十趴不可持續，黃仁勳事件只是催化劑。</div>
+<div class="box"><strong>Nscale 對產業中性、對供應鏈負面</strong><br>Neo Cloud 融資斷鏈讓 Dell、Vertiv、Caterpillar 連動跌；巨頭可接手許可土地電力，但買家變少使供應鏈議價力下降。</div>
+<div class="box"><strong>輝達只租不賣要看帳掛在哪</strong><br>東南亞算力最多約兩成，偏宣示；若租賃資產掛輝達本體，毛利率與估值架構要重算，未來幾週看細節。</div>
+<div class="box"><strong>CSP 砍零組件、機櫃台數不變</strong><br>可能是 double booking 修正與中國庫存接手；晶片、封裝、載板未調整，零組件股已便宜但避開明確受衝擊者。</div>
+<div class="box"><strong>RMP 是下週反攻訊號，基本面暫時失效</strong><br>Fed 買短債放流動性對症融資疑慮；Broadcom 財報超預期仍被壓回，說明基本面與短期報酬可以錯位。</div>
+<h2>主題一：回檔中的奇點信仰——先當空方市，卻不做空</h2>
+<h3>關鍵詞導讀</h3><table><tr><th>關鍵詞</th><th>分類</th><th>一句話</th></tr><tr><td data-label="關鍵詞">季線</td><td data-label="分類">技術指標</td><td data-label="一句話">約一季的平均成本線，跌破且反彈上不去常被視為空方格局。</td></tr><tr><td data-label="關鍵詞">Singularity（技術奇點）</td><td data-label="分類">產業敘事</td><td data-label="一句話">AI 進步加速到模型一兩個月換手、新突破隨時出現的階段。</td></tr><tr><td data-label="關鍵詞">選擇權權利金比喻</td><td data-label="分類">部位管理</td><td data-label="一句話">做多要扛的波動被比作買選擇權付出的權利金，換取上行爆發機會。</td></tr><tr><td data-label="關鍵詞">記憶體成本占比</td><td data-label="分類">產業指標</td><td data-label="一句話">節目稱 AI 採購中記憶體已占三成多，巨頭三四成預算花在此。</td></tr><tr><td data-label="關鍵詞">SAN 值</td><td data-label="分類">心態管理</td><td data-label="一句話">借遊戲術語指心情與精神穩定度，資產越大越是投資成敗關鍵。</td></tr></table>
+<h3>回檔傳導鏈</h3><ul>
+<li style="margin-left:0px">零組件與記憶體漲到滿，AI 採購成本結構失衡</li>
+<li style="margin-left:24px">市場重估融資利率與資本支出報酬率</li>
+<li style="margin-left:24px">民主黨擬改革資料中心，政策不確定性上升</li>
+<li style="margin-left:48px">指數跌破季線、反彈無力，先當空方格局</li>
+<li style="margin-left:48px">主持人縮小多方、不上空單，等待新催化</li>
 </ul>
-<h3>名詞卡：Singularity（奇點）</h3>
-<p><strong>生活比喻：</strong>像站在新大陸入口，知道地圖會重畫，但不知道下一條河在哪天出現。</p>
-<p><strong>在產業鏈的位置：</strong>在本集是部位決策的最上層假設，決定做多賠率的想像空間。</p>
-<p><strong>容易搞混：</strong>不是「AI 很熱」的意思，而是突破時點不可測、做空容易被新消息軋空。</p>
-<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>原句佐證：我們要的是往上的幾百倍，那個才是我們要賺的東西（約 4 分）。</li><li>做多像額外拿一個 option，權利金就是要扛的波動（約 4 分）。</li><li>反證條件寫在前面：反彈碰季線再掉下來甚至破底，就往 2022 年規劃（約 5 分）。</li></ul>
 <h3>名詞卡：季線壓頭</h3>
-<p><strong>生活比喻：</strong>像天花板比地板可信：跳起來會撞頭，掉下去地板可能只是畫的。</p>
-<p><strong>在產業鏈的位置：</strong>技術面壓力位，用於短線停利與部位節奏，不是產業基本面。</p>
-<p><strong>容易搞混：</strong>支撐是假的、壓力是真的，意思是別把支撐當保險。</p>
-<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>原句佐證：一般壓力都是很真實的，支撐是假的，壓力是真的（約 50 分）。</li><li>台光電案例：一週噴 30％代表搶到反彈，但沒識別季線壓頭格局（約 50 分）。</li><li>識別到東西與執行好是兩件事，復盤都懂、盤中手腳跟不上是天賦落差。</li></ul>
+<p><strong>生活比喻：</strong>像天花板壓在頭頂，跳得再高也會撞到，除非用力突破並站穩。</p>
+<p><strong>在產業鏈的位置：</strong>技術面格局判斷，決定短線是搶反彈還是順勢保守。</p>
+<p><strong>容易搞混：</strong>跌破季線不等於基本面崩壞；主持人同時相信長期 AI 趨勢。</p>
+<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>節目原句（約 50 分）：「一般季線壓頭你要給個尊重，就是壓到就是高機率會掉下來。」</li><li>用法：題材再強，若點位在季線下，先把獲利當搶反彈看，停利紀律要更嚴。</li><li>反證：放量站回季線且回測不破，空方格局假設就要修正。</li></ul>
+<h3>名詞卡：記憶體毛利八九十趴</h3>
+<p><strong>生活比喻：</strong>像颱風天雨傘賣十倍價，短期暴利但客戶會記仇、天晴就砍價。</p>
+<p><strong>在產業鏈的位置：</strong>AI 供應鏈上游零組件，成本占比高到影響巨頭資本支出決策。</p>
+<p><strong>容易搞混：</strong>毛利高不等於可持續；節目明說這種水準 unstable、本來就會下來。</p>
+<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>節目原句（約 26 分）：「記憶體漲到什麼毛利八九十以上，你就知道這個東西是 unstable。」</li><li>公開查證：本集未給記憶體廠財報數字，此為主持人市場觀察，引用時標轉述。</li><li>用法：看到零組件毛利異常高，先問客戶能忍多久、替代與庫存何時出現。</li></ul>
 <h3>放回原句</h3>
-<div class="box">「你現在的痛都只是小痛，恭喜你，未來只會更痛。」 <span class="time">（約 2 分）</span><br>資產愈大震盪金額愈大，痛感放大代表規模成長，前提是走在正確道路上。
-<br>同一段也說之前的痛苦只是小擦傷、現在是傷筋挫骨。
+<div class="box">「現在做多有點像說，額外再送你一個 option 的感覺，那這 option 的權利金，可能就是你在市場裡面要扛到這些波動。」 <span class="time">（約 4 分）</span><br>不做空的理由不是看不見風險，而是願意付波動成本換取奇點爆發的上行。
+<br>與 QA 搶反彈不同：這是長線部位哲學，不是短線交易技巧。
 </div>
-<div class="box">「我們要的是往上的幾百倍，那個才是我們要賺的東西。」 <span class="time">（約 4 分）</span><br>不做空的賠率理由：奇點情境下往上空間遠大於做空的幾十％。
-<br>前一句把做多比喻為額外拿一個 option、權利金是波動。
-</div>
-<div class="box">「支撐是假的，壓力是真的，這段話大家揣摩一下。」 <span class="time">（約 50 分）</span><br>季線壓頭時尊重壓力，不要把支撐當成必然守住的保險。
-<br>用於聽眾台光電獲利吐回的復盤。
+<div class="box">「你現在的痛都只是小痛，恭喜你未來只會更痛。」 <span class="time">（約 2 分）</span><br>資產變大後絕對波動金額只會更大，痛苦放大反而代表走在累積資產的路上。
+<br>安慰 CSP 朋友的語境，不是叫人無限加碼或開槓桿。
 </div>
 <h3>拼故事</h3>
-<ol><li>記憶體等零組件漲滿，占 AI 採購三成多，巨頭報酬率被質疑。</li><li>市場回檔十幾％並遇季線壓頭，線型上做空看似合理。</li><li>但奇點情境下新突破時點不可測，放空的賠率與被軋風險不對稱。</li><li>因此不放空、縮小多單，用部位大小買往上的選擇權。</li><li>若反彈季線再破底，劇本切換為 2022 年式防守規劃。</li></ol>
-<p><strong>孟恭的態度：</strong>痛但不翻空，強調維持心情大於一切；現在的痛只是小痛，資產變大後只會更痛（約 2 分）。少分享部位，避免聽眾把他的倉位當訊號。</p>
-<p><strong>為什麼這段重要：</strong>常見誤解是把「不做空」讀成無條件看多；本集重點恰是方向與倉位分離，謹慎可以表現為小倉位，而非翻空。</p>
-<h2>主題二：Neo Cloud 融資斷鏈——只租不賣、砍單與流動性</h2>
-<h3>關鍵詞導讀</h3><table><tr><th>關鍵詞</th><th>分類</th><th>一句話</th></tr><tr><td>Neo Cloud</td><td>商業模式／產業指標</td><td>新興 AI 算力租賃業者，靠融資搶土地、電力與設備，資金成本敏感。</td></tr><tr><td>高階算力非大宗商品</td><td>產品／架構</td><td>大叢集加好網通的算力仍漲價，五千卡以下低階才降價，價格分層而非齊跌。</td></tr><tr><td>只租不賣</td><td>商業模式／產業指標</td><td>NVIDIA 保留系統所有權、出租算力並審查終端消費者，防晶片轉運。</td></tr><tr><td>整機櫃預測台數</td><td>商業模式／產業指標</td><td>CSP 砍零組件但機櫃台數不變，是需求結構調整而非總量崩落的訊號。</td></tr><tr><td>儲備管理購買（RMP）</td><td>財務口徑</td><td>紐約聯準會買短債補充銀行儲備，屬技術性流動性操作、非量化寬鬆。</td></tr><tr><td>土地、電力、許可證</td><td>商業模式／產業指標</td><td>資料中心短料中的短料，決定誰能把算力真正蓋出來上線。</td></tr></table>
-<h3>Neo Cloud 斷鏈的受惠／受害傳導</h3><ul>
-<li style="margin-left:0px">Nscale 融資受阻、建置中資料中心可能無法完成</li>
-<li style="margin-left:24px">供應鏈受害：Dell、Vertiv、Caterpillar 一起摔</li>
-<li style="margin-left:24px">巨頭受惠：土地、電力、許可證與採購內容可被接手</li>
-<li style="margin-left:48px">買家變少，供應商議價力下降</li>
-<li style="margin-left:72px">新瓶頸回到融資成本與流動性訊號（聯準會買短債）</li>
+<ol><li>零組件與記憶體漲價太兇，AI 採購三成以上花在記憶體，市場重估報酬率。</li><li>政策面又傳民主黨要改革資料中心，AI 占美國 GDP 成長大宗的疑慮放大。</li><li>指數跌破季線、反彈上不去，短線先當空方格局並接受回檔。</li><li>但模型一兩個月換手、新催化隨時可能出現，主持人選擇縮小多方而非做空。</li><li>下週看 RMP 流動性訊號能否帶動反攻，驗證這是整理還是更深修正。</li></ol>
+<p><strong>孟恭的態度：</strong>謹慎但不悲觀：承認盤面不舒服、自己也回檔十幾趴，卻因奇點信仰拒絕在這個位置爆倉或重壓空單，寧可少買一點扛過去。</p>
+<p><strong>為什麼這段重要：</strong>這段把技術格局與長期信仰分開，避免把「季線下」誤讀成全面看空，也避免把「相信 AI」誤讀成可以無限槓桿。部位大小才是兩者之間的橋。</p>
+<h2>主題二：Neo Cloud 融資斷鏈與輝達只租不賣——誰接手稀缺資源</h2>
+<h3>關鍵詞導讀</h3><table><tr><th>關鍵詞</th><th>分類</th><th>一句話</th></tr><tr><td data-label="關鍵詞">Neo Cloud</td><td data-label="分類">商業模式</td><td data-label="一句話">新興 AI 算力租賃業者，靠融資買設備再出租算力，槓桿與利率敏感。</td></tr><tr><td data-label="關鍵詞">高階算力</td><td data-label="分類">產品／架構</td><td data-label="一句話">搭配好網通、大 cluster 與高速互聯的算力，節目引馬斯克說價格仍漲。</td></tr><tr><td data-label="關鍵詞">許可／土地／電力</td><td data-label="分類">產業瓶頸</td><td data-label="一句話">資料中心最缺的不是晶片而是 permit、土地與電力，被稱瓶頸中的瓶頸。</td></tr><tr><td data-label="關鍵詞">只租不賣</td><td data-label="分類">商業模式／合規</td><td data-label="一句話">輝達保留系統所有權出租給區域雲端商，藉此審查終端使用者、防轉售。</td></tr><tr><td data-label="關鍵詞">議價力</td><td data-label="分類">產業指標</td><td data-label="一句話">買家越多供應商越能價高者得；買家變少，溢價更難談。</td></tr></table>
+<h3>融資斷鏈的傳導</h3><ul>
+<li style="margin-left:0px">利率與利差上升，Neo Cloud 募資變難</li>
+<li style="margin-left:24px">Nscale 資料中心建設暫停，Dell 等供應鏈連動跌</li>
+<li style="margin-left:24px">巨頭現金充裕，可接手土地、電力與採購內容</li>
+<li style="margin-left:48px">對產業中性甚至利多，對供應鏈議價負面</li>
+<li style="margin-left:48px">輝達改租賃模式，合規與財務架構同時被檢視</li>
 </ul>
 <h3>名詞卡：Neo Cloud</h3>
-<p><strong>生活比喻：</strong>像用貸款搶地蓋商場的開發商，租客需求再旺，融資斷了工地就停。</p>
-<p><strong>在產業鏈的位置：</strong>位於巨頭 CSP 與設備供應商之間，是算力擴張最靠槓桿的一層。</p>
-<p><strong>容易搞混：</strong>一家倒下不等於算力需求消失；要分清融資問題與終端需求問題。</p>
-<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>原句佐證：升息對 Neo Cloud 的影響非常大，募資越來越困難（約 19–20 分）。</li><li>路透報導：Nscale 暫停西維吉尼亞 Monarch 園區施工，預期 2027 年第一季完成融資；園區規劃 8 GW、資本投入逾 690 億美元。</li><li>Dell 與其設備租賃初始期租金約 25.4 億美元，Dell 股價當日跌約 7％。</li></ul>
-<h3>名詞卡：只租不賣</h3>
-<p><strong>生活比喻：</strong>像房東不賣房、只出租並保留查房權，租客不能轉手賣掉房子。</p>
-<p><strong>在產業鏈的位置：</strong>NVIDIA 對東南亞／區域雲的新合規模式，介於晶片銷售與雲端服務之間。</p>
-<p><strong>容易搞混：</strong>不是全面改租賃；公開報導指區域雲與 Vera Rubin 系統，定義與條款未明。</p>
-<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>原句佐證：這個算力是要掛在哪、這個機子是要掛在哪（約 22 分）。</li><li>東南亞算力最多約兩成、沒有 50％或 80％，主要多數還在美國本土（約 24 分）。</li><li>後續看財報揭露：租賃收入認列、資產折舊與殘值風險由誰承擔。</li></ul>
-<h3>名詞卡：儲備管理購買（RMP）</h3>
-<p><strong>生活比喻：</strong>像水庫補水維持水位，不是開閘放水刺激下游。</p>
-<p><strong>在產業鏈的位置：</strong>貨幣政策的技術層，影響銀行儲備與短端利率控制，不等於降息。</p>
-<p><strong>容易搞混：</strong>買短債不等於量化寬鬆，紐約聯準會明言與政策立場分開。</p>
-<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>原句佐證：雖然規模沒有到很大，可是它就是一個買短債放流動性的行為（約 28 分）。</li><li>2026 年 12 月 14 日至 2027 年 1 月 14 日買約 100 億美元短債，另加 124 億美元到期再投資。</li><li>追蹤重點是訊號效果與後續規模，而非首月金額本身。</li></ul>
+<p><strong>生活比喻：</strong>像借錢買一整排計程車再出租的車行，車價與利息一漲就喘不過氣。</p>
+<p><strong>在產業鏈的位置：</strong>算力需求端與供應鏈買家，介於晶片廠與終端 AI 客戶之間。</p>
+<p><strong>容易搞混：</strong>不等於所有雲端商；巨頭 CSP 現金多，抗壓能力完全不同。</p>
+<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>節目原句（約 19 分）：「升息對 Neo Cloud 的影響非常大……他們募資是越來越困難。」</li><li>公開查證：Reuters 報導 Nscale 暫停西維吉尼亞 Monarch 園區建設，待融資完成、預期 2027 年第一季關閉融資；Dell 單日跌 7%。</li><li>用法：看 Neo Cloud 先看融資到期、利差與客戶預付，而不是只看算力需求。</li></ul>
+<h3>名詞卡：只租不賣（資產掛哪）</h3>
+<p><strong>生活比喻：</strong>像車廠不賣車改長租，車還在自己帳上，折舊與殘值都要自己扛。</p>
+<p><strong>在產業鏈的位置：</strong>輝達商業模式與合規的交界，影響毛利率、資產負債表與估值倍數。</p>
+<p><strong>容易搞混：</strong>不是全面改租賃；公開報導指區域雲端商的 Vera Rubin 系統，範圍有限。</p>
+<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>節目原句（約 22 分）：「這個算力是要掛在哪？……應該是掛在 NVIDIA 自己本身。」</li><li>公開查證：SCMP 報導黃仁勳國會證詞稱區域雲端商不能轉售不屬於自己的系統，輝達保留所有權並審查終端用戶。</li><li>用法：追蹤租賃收入認列、折舊年限與子公司安排，三者決定估值衝擊大小。</li></ul>
 <h3>放回原句</h3>
-<div class="box">「算力看起來是 commodity，但它其實不是。」 <span class="time">（約 18 分）</span><br>高階算力配好網通與大叢集仍漲價，低階才降價，價格分層。
-<br>引述馬斯克前陣子的說法。
+<div class="box">「這些 Neo Cloud 倒掉，對馬斯克或是對一些巨頭來講，可能是好事。」 <span class="time">（約 19 分）</span><br>倒下的業者釋出最稀缺的許可、土地與電力，現金充裕的巨頭反而能接手加速。
+<br>對供應鏈則相反：買家變少、價格更難談，不能把中性解讀成全面利多。
 </div>
-<div class="box">「土地的取得、電力的取得，它反而變成是瓶頸中的瓶頸，就是我們講的短料中的短料。」 <span class="time">（約 19 分）</span><br>最缺的不是 GPU 或記憶體，而是能蓋資料中心的土地電力許可。
-<br>因此 Neo Cloud 倒下釋放的正是巨頭最缺的資源。
-</div>
-<div class="box">「就算他可能真的要倒下或是要出售的話，應該都會有很多人想要接手。」 <span class="time">（約 21 分）</span><br>Nscale 事件不必然擴散為系統性崩落，資產有人接。
-<br>朋友一度傳出要直接破產，後來沒有那麼嚴重。
+<div class="box">「你做租賃生意跟你本來賣東西，你的整個財務的架構跟估值全部都要重新做過。」 <span class="time">（約 22 分）</span><br>只租不賣的關鍵不在宣示，而在收入認列、資產與毛利率的會計與估值重算。
+<br>若掛海外子公司，影響可能較小，主持人保留了這個可能。
 </div>
 <h3>拼故事</h3>
-<ol><li>Nscale 融資受阻、資料中心可能無法完成，市場解讀為泡沫破裂起點。</li><li>供應鏈先受害，Dell、Vertiv、Caterpillar 因訂單與曝險被賣出。</li><li>但高階算力價格仍漲，顯示終端需求未同步崩落，倒下者釋放土地電力許可。</li><li>NVIDIA 以只租不賣收緊終端流向，CSP 砍零組件但機櫃台數不變。</li><li>下週驗證點是聯準會買短債的流動性訊號，市場是否買單。</li></ol>
-<p><strong>孟恭的態度：</strong>不先往悲觀方向看，盡量往好的一面看（約 17、20 分）；認為巨頭期待 Neo Cloud 爆炸接手資產，但對供應鏈議價力轉弱與流動性訊號保持警戒。</p>
-<p><strong>為什麼這段重要：</strong>常見誤解是把單一業者融資事件等同 AI 需求見頂；本集示範拆開融資、需求、成本與政策四條線分別驗證。</p>
-<h2>主題三：AI 助理的邊界——最小授權、注意力與半自動</h2>
-<h3>關鍵詞導讀</h3><table><tr><th>關鍵詞</th><th>分類</th><th>一句話</th></tr><tr><td>最小授權</td><td>商業模式／產業指標</td><td>先給 AI 代理最少必要權限、逐步開放，而非一開始全開。</td></tr><tr><td>針對機器人的詐騙</td><td>產品／架構</td><td>藏給機器人看的惡意指令，藉漏洞拐走使用者的資料或錢財。</td></tr><tr><td>注意力經濟</td><td>商業模式／產業指標</td><td>誰能打斷與佔據注意力誰就握有價值，保護注意力成為新需求。</td></tr><tr><td>半自動化助理</td><td>產品／架構</td><td>一個口令一個動作，人保留核准權，固定事項才授權自動處理。</td></tr><tr><td>Token 燒錢</td><td>財務口徑</td><td>放任代理全自動運行產生的無意義運算成本，效率帳要算進去。</td></tr></table>
-<h3>名詞卡：最小授權</h3>
-<p><strong>生活比喻：</strong>像先給新助理影印室鑰匙，而不是第一天就給金庫密碼。</p>
-<p><strong>在產業鏈的位置：</strong>位於使用者與 AI 代理之間的信任邊界，決定出事時的損失上限。</p>
-<p><strong>容易搞混：</strong>不是不用 AI，而是授權速度跟上信任證據的速度。</p>
-<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>原句佐證：有些東西是給機器人看的，它會藉由一些漏洞把你的資料或是把你的錢騙走（約 17 分）。</li><li>對 Meta 信任度低是授權保守的理由之一，平台詐騙留言未解。</li><li>實務順序：唯讀、草稿、需核准執行、才考慮自動執行。</li></ul>
-<h3>名詞卡：注意力經濟</h3>
-<p><strong>生活比喻：</strong>像每個人腦中有一塊廣告看板，電話與通知是強行插播。</p>
-<p><strong>在產業鏈的位置：</strong>社群與通訊產品的競爭層，AI 代理氾濫後保護需求上升。</p>
-<p><strong>容易搞混：</strong>洗留言短期衝曝光，長期是品牌信任的負資產。</p>
-<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>品牌用機器人洗留言將嚴重損害形象（約 11–14 分段落）。</li><li>Muse 通知分層、不強占注意力，是他肯定的設計。</li><li>評估 AI 產品時，除了功能也要看它如何對待你的注意力。</li></ul>
+<ol><li>Nscale 融資出問題、資料中心可能蓋不完，市場先殺其供應鏈 Dell、Vertiv、Caterpillar。</li><li>悲觀解讀是泡沫起點、一家倒一百家；主持人提醒高階算力價格仍漲，需求未消失。</li><li>最稀缺的是許可、土地、電力，巨頭有能力接手倒下業者的場地與採購。</li><li>因此對產業中性、對巨頭甚至利多，但供應鏈少了搶貨買家、議價力下降。</li><li>同時輝達以只租不賣回應國會，合規加強卻帶來租賃資產掛帳的財務問題。</li></ol>
+<p><strong>孟恭的態度：</strong>不先往悲觀看，傾向相信巨頭能化解 Nscale 事件；但對供應鏈明確保守，也提醒鬼故事很多、破產傳言未證實前不要自己嚇自己。</p>
+<p><strong>為什麼這段重要：</strong>同一事件對不同環節方向相反，是本集最核心的產業思維：需求消失與買家洗牌是兩回事，誤把後者當泡沫破裂會錯殺巨頭、誤把中性當利多會高估供應鏈。</p>
+<h2>主題三：機櫃不砍、零組件砍——供應鏈分層與流動性訊號</h2>
+<h3>關鍵詞導讀</h3><table><tr><th>關鍵詞</th><th>分類</th><th>一句話</th></tr><tr><td data-label="關鍵詞">Rack forecast</td><td data-label="分類">產業指標</td><td data-label="一句話">CSP 規劃的伺服器機櫃台數，本集稱未下修，是需求未崩的關鍵證據。</td></tr><tr><td data-label="關鍵詞">Double booking</td><td data-label="分類">供應鏈行為</td><td data-label="一句話">怕漲價或缺貨而重複下單備料，景氣轉向時訂單修正幅度被放大。</td></tr><tr><td data-label="關鍵詞">Substrate（載板）</td><td data-label="分類">產品／架構</td><td data-label="一句話">封裝用載板，節目稱與晶片、後段封裝一樣未見調整。</td></tr><tr><td data-label="關鍵詞">RMP</td><td data-label="分類">貨幣政策</td><td data-label="一句話">準備金管理購債，Fed 買短債釋放流動性、維持銀行準備金充裕。</td></tr><tr><td data-label="關鍵詞">基本面失效期</td><td data-label="分類">市場階段</td><td data-label="一句話">財報再好股價也不漲的階段，基本面與短期報酬暫時脫鉤。</td></tr></table>
+<h3>供應鏈分層</h3><ul>
+<li style="margin-left:0px">CSP 機櫃台數 forecast 不變，總需求未砍</li>
+<li style="margin-left:24px">部分零組件下修：double booking 修正＋中國庫存接手</li>
+<li style="margin-left:24px">晶片、後段封裝、載板未見調整</li>
+<li style="margin-left:48px">零組件股已跌到便宜，但避開明確受衝擊項目</li>
+<li style="margin-left:48px">Fed RMP 放流動性，驗證市場是否願意反攻</li>
+</ul>
+<h3>名詞卡：Double booking</h3>
+<p><strong>生活比喻：</strong>像怕餐廳客滿同時訂三家，最後只去一家，另外兩家的訂位全取消。</p>
+<p><strong>在產業鏈的位置：</strong>零組件訂單層，FOMO 搶料時最嚴重，修正時跌幅也最先出現。</p>
+<p><strong>容易搞混：</strong>訂單下修不等於終端需求同幅下修，要先看機櫃台數有沒有變。</p>
+<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>節目原句（約 25 分）：「可能有一些 double booking 的情形產生……他可能在本來零件方面買的是偏多。」</li><li>用法：供應鏈砍單新聞先分層：機櫃、晶片、封裝、零組件各砍多少。</li><li>反證：若後續機櫃 forecast 也下修，樂觀解讀就失效。</li></ul>
+<h3>名詞卡：RMP（準備金管理購債）</h3>
+<p><strong>生活比喻：</strong>像水庫管理員小幅放水穩水位，不是洪水式寬鬆，重點是訊號。</p>
+<p><strong>在產業鏈的位置：</strong>貨幣政策流動性工具，直接對應市場的融資與流動性疑慮。</p>
+<p><strong>容易搞混：</strong>不等於 QE 大放水；規模不大，節目也明說像國安基金護盤的訊號。</p>
+<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>節目原句（約 28 分）：「Fed 重啟 RMP，雖然他的規模沒有到很大，可是他就是一個買短債去放流動性的行為。」</li><li>公開查證：紐約 Fed 計畫 12 月 14 日至 1 月 14 日買約 100 億美元短債，另有約 124 億美元再投資購買。</li><li>用法：看市場對訊號的反應，而非只看金額；沒反應代表疑慮更深。</li></ul>
 <h3>放回原句</h3>
-<div class="box">「把它想像成是一個非常聰明的助理，你現在一開始都可以先用半自動的方式，反正一個口令一個動作。」 <span class="time">（約 16 分）</span><br>AI 定位是效率助理而非全權代行，人保留核准權。
-<br>固定事項如每天清理資訊，才可授權自動做。
+<div class="box">「他們目前在做的砍單是，在 Rack 的 Forecast 是一樣的……只是在 supply chain 的某些零組件裡面，能夠注意到它有下修。」 <span class="time">（約 24 分）</span><br>砍單要分層看：總台數不變、零組件修正，比較像備料正常化而非需求崩塌。
+<br>主持人也承認這是市場情報、先往樂觀解讀，不是公司公告證實。
 </div>
-<div class="box">「有可能未來會有一些詐騙是針對機器人做的。」 <span class="time">（約 16 分）</span><br>攻擊面從人轉向代理，授權範圍決定損失上限。
-<br>網頁內容不是給人看、是給機器人看的惡意指令。
+<div class="box">「這個盤已經進入到，你的基本面分析不一定會為你帶來報酬的一段時間。」 <span class="time">（約 29 分）</span><br>Broadcom 財報超預期仍被壓回，提醒短期報酬由情緒與流動性主導。
+<br>長期他仍相信基本面與股價高度相關，只是會有看似失效的波折期。
 </div>
 <h3>拼故事</h3>
-<ol><li>Muse 登台實測好用，像任勞任怨的小助理，效率提升是真的。</li><li>但代理權限全開會放大詐騙與誤操作風險，隱形指令攻擊成為新威脅。</li><li>機器人洗留言氾濫，品牌信任與注意力被侵蝕。</li><li>因此採最小授權、半自動核准，保護注意力與資安。</li><li>AI 怎麼賺錢仍未知，先賺效率、不要 FOMO 自動變現。</li></ol>
-<p><strong>孟恭的態度：</strong>肯定工具、警惕授權；討厭被電話強行打斷，期待更尊重注意力的產品（約 11–14 分段落）。</p>
-<p><strong>為什麼這段重要：</strong>常見誤解是把代理能力等同可全權託付；本集把能力、授權、注意力三件事分開，是使用 AI 的基本功。</p>
-<h2>提及標的與看法</h2><table><tr><th>標的</th><th>看法</th></tr><tr><td>Nscale</td><td>Neo Cloud 融資受阻、Monarch 園區停工；主持人認為就算倒下也有人接手，非需求消失。</td></tr><tr><td>Dell（DELL）</td><td>供應伺服器，並有約 25.4 億美元初始期租金的設備租賃安排，股價單日跌約 7％。</td></tr><tr><td>Vertiv（VRT）／Caterpillar（CAT）</td><td>Nscale 散熱與設備供應鏈受波及一起摔；屬買家減少、議價力轉弱的一側。</td></tr><tr><td>NVIDIA（NVDA）</td><td>東南亞改只租不賣、保留所有權審查終端；影響看租賃資產入帳方式，整體偏宣示。</td></tr><tr><td>Broadcom（AVGO）</td><td>財報非常好甚至超預期，股價卻盤整半年、漲了被壓回，佐證流動性疑慮。</td></tr><tr><td>Meta（META）／Muse</td><td>實測好用但信任度低，建議最小授權；通知分層的注意力設計受肯定。</td></tr><tr><td>台光電（2383）</td><td>聽眾題材交易案例：一週曾噴約三成、吐回獲利，用來說明尊重季線壓力。</td></tr><tr><td>Google（GOOGL）</td><td>被用來說明模型領先地位輪替、不要笑看落後者，隨時可能換手領先。</td></tr></table>
+<ol><li>CSP 砍單消息傳出，但機櫃台數 forecast 不變，下修集中在部分零組件。</li><li>過去 FOMO 搶料與怕漲價造成 double booking，現在把備料調回合理範圍。</li><li>中國算力被封後有庫存可接手，美系廠商若真需要算力應能吸收這部分。</li><li>晶片、封裝、載板未調整，零組件股已便宜，主持人只避開明確受衝擊者。</li><li>Fed 重啟 RMP 對症流動性疑慮，下週市場是否反攻成為驗證點。</li></ol>
+<p><strong>孟恭的態度：</strong>把這段定義為戰場整理：承認零組件訊號要提高警覺、自己在閃，但不認為是腰斬級利空；對 Broadcom 式基本面失效則坦承無奈、美股放推。</p>
+<p><strong>為什麼這段重要：</strong>分層看供應鏈能避免一則砍單新聞就全面看空，也能避免用機櫃不變就忽略零組件的真實壓力。流動性訊號的市場反應，是判斷整理或轉空的下一步證據。</p>
+<h2>提及標的與看法</h2><table><tr><th>標的</th><th>看法</th></tr><tr><td data-label="標的">NVIDIA（NVDA）</td><td data-label="看法">東南亞改只租不賣，在意資產掛本體或子公司對毛利率與估值的影響，整體偏宣示、影響有限。</td></tr><tr><td data-label="標的">Broadcom（AVGO）</td><td data-label="看法">財報非常好甚至超預期，卻盤整半年、漲後被壓回，是基本面不一定帶來報酬的例子。</td></tr><tr><td data-label="標的">Dell／Vertiv／Caterpillar</td><td data-label="看法">Nscale 供應鏈連動下跌；買家變少對供應鏈議價不利。</td></tr><tr><td data-label="標的">Nscale／Neo Cloud</td><td data-label="看法">融資問題可能使資料中心無法完成；升息與利差對其募資衝擊遠大於巨頭。</td></tr><tr><td data-label="標的">Meta Muse</td><td data-label="看法">試用肯定助理功能，但提醒 agent 最小權限、防機器人釣魚，品牌洗留言損害形象。</td></tr><tr><td data-label="標的">台光電（2383）</td><td data-label="看法">QA 聽眾一週噴三成又吐回，教訓是季線壓頭要尊重、識別與執行是兩件事。</td></tr><tr><td data-label="標的">0050／VT</td><td data-label="看法">QA 建議長輩定期定額，不要道聽塗說亂買不懂的新 ETF。</td></tr></table>
 <h2>延伸閱讀：對應到公司</h2><p>這是產業地圖，不是買進名單。</p>
-<h3>主題一：回檔與部位紀律</h3><table><tr><th>環節</th><th>在做什麼</th><th>美股代表</th><th>台股代表</th></tr><tr><td>記憶體供應</td><td>HBM 與 DRAM 漲價，占 AI 採購三成多</td><td>Micron（推論）</td><td>南亞科（推論）</td></tr><tr><td>AI 資本支出買家</td><td>巨頭採購報酬率被質疑、節奏放緩</td><td>Microsoft、Google（推論）</td><td>—</td></tr><tr><td>題材交易案例</td><td>聽眾買進後吐回獲利，說明季線壓力</td><td>—</td><td>台光電（2383）</td></tr></table>
-<h3>主題二：Neo Cloud 與只租不賣</h3><table><tr><th>環節</th><th>在做什麼</th><th>美股代表</th><th>台股代表</th></tr><tr><td>Neo Cloud 業者</td><td>融資受阻、園區停工，資產可能被接手</td><td>Nscale</td><td>—</td></tr><tr><td>伺服器與租賃曝險</td><td>供應設備並提供設備租賃融資</td><td>Dell（DELL）</td><td>廣達（推論）</td></tr><tr><td>散熱／電力設備</td><td>供應鏈受停工波及、議價力轉弱</td><td>Vertiv（VRT）、Caterpillar（CAT）</td><td>奇鋐（推論）</td></tr><tr><td>加速器與合規模式</td><td>只租不賣、保留所有權審查終端</td><td>NVIDIA（NVDA）</td><td>台積電（2330）</td></tr><tr><td>客製化 AI 晶片</td><td>財報佳但股價被壓回，佐證流動性疑慮</td><td>Broadcom（AVGO）</td><td>—</td></tr></table>
-<h3>主題三：AI 助理與注意力</h3><table><tr><th>環節</th><th>在做什麼</th><th>美股代表</th><th>台股代表</th></tr><tr><td>AI 助理平台</td><td>Muse 登台，虛擬替身與生活助理</td><td>Meta（META）</td><td>—</td></tr><tr><td>資安防護</td><td>防代理詐騙與隱形指令攻擊</td><td>CrowdStrike（推論）</td><td>—</td></tr><tr><td>注意力保護</td><td>通知分層、減少強行打斷</td><td>—</td><td>—</td></tr></table>
+<h3>主題一：回檔與記憶體成本</h3><table><tr><th>環節</th><th>在做什麼</th><th>美股代表</th><th>台股代表</th></tr><tr><td data-label="環節">記憶體</td><td data-label="在做什麼">成本占 AI 採購三成多、毛利八九十趴不可持續，是修正催化核心</td><td data-label="美股代表">Micron（推論）</td><td data-label="台股代表">南亞科、華邦電（推論）</td></tr><tr><td data-label="環節">雲端巨頭 CSP</td><td data-label="在做什麼">資本支出被重估報酬率，現金充裕抗壓較強</td><td data-label="美股代表">Microsoft、Google、Amazon（推論）</td><td data-label="台股代表">—</td></tr><tr><td data-label="環節">AI agent 產品</td><td data-label="在做什麼">Muse 登台，主打虛擬替身與生活助理，資安與注意力成議題</td><td data-label="美股代表">Meta</td><td data-label="台股代表">—</td></tr></table>
+<h3>主題二：Neo Cloud 與只租不賣</h3><table><tr><th>環節</th><th>在做什麼</th><th>美股代表</th><th>台股代表</th></tr><tr><td data-label="環節">Neo Cloud</td><td data-label="在做什麼">融資斷鏈、資料中心暫停，土地電力可能被巨頭接手</td><td data-label="美股代表">Nscale、CoreWeave</td><td data-label="台股代表">—</td></tr><tr><td data-label="環節">伺服器與散熱供應鏈</td><td data-label="在做什麼">Nscale 連動下跌，買家變少議價力下降</td><td data-label="美股代表">Dell、Vertiv、Caterpillar</td><td data-label="台股代表">緯穎、奇鋐（推論）</td></tr><tr><td data-label="環節">AI 晶片與租賃模式</td><td data-label="在做什麼">東南亞只租不賣審查終端用戶，資產掛帳影響毛利率</td><td data-label="美股代表">NVIDIA</td><td data-label="台股代表">台積電（推論）</td></tr></table>
+<h3>主題三：供應鏈分層與流動性</h3><table><tr><th>環節</th><th>在做什麼</th><th>美股代表</th><th>台股代表</th></tr><tr><td data-label="環節">零組件</td><td data-label="在做什麼">CSP 砍單集中於此，double booking 修正，股價已便宜</td><td data-label="美股代表">—</td><td data-label="台股代表">台光電（2383，QA 提及）</td></tr><tr><td data-label="環節">晶片／封裝／載板</td><td data-label="在做什麼">節目稱未見調整，是需求未崩的佐證</td><td data-label="美股代表">Broadcom（AVGO）</td><td data-label="台股代表">台積電、日月光投控（推論）</td></tr><tr><td data-label="環節">流動性政策</td><td data-label="在做什麼">Fed 重啟 RMP 買短債，訊號意義大於金額</td><td data-label="美股代表">Federal Reserve</td><td data-label="台股代表">—</td></tr></table>
 <h2>把點連成線</h2>
-<h3>A. 一條主軸</h3><p>主軸是「成本與融資先出問題，需求還沒被證偽」：記憶體漲滿壓縮報酬率、Neo Cloud 融資斷鏈、政策收緊終端流向，三者讓市場修正；但高階算力仍漲、機櫃台數不變、巨頭能接手資產，所以主持人選擇小倉位做多而非翻空，並把 AI 工具的授權與注意力邊界當成同一時代的生存功課。</p>
-<h3>B. 瓶頸 → 解法 → 新瓶頸</h3><ul><li>瓶頸：GPU 與記憶體短缺漲價 → 解法：巨頭加碼資本支出搶料 → 新瓶頸：記憶體占採購三成多、報酬率被質疑（進行中，受害者為買家毛利，受惠者為記憶體供應商）。</li><li>瓶頸：土地、電力、許可證稀缺 → 解法：Neo Cloud 槓桿搶建 → 新瓶頸：融資成本上升、Nscale 停工，資產轉手巨頭（已發生，供應鏈受害、巨頭受惠）。</li><li>瓶頸：晶片轉運與終端流向難控 → 解法：NVIDIA 只租不賣加審查 → 新瓶頸：租賃資產入帳與估值口徑未明（進行中，區域雲受限）。</li><li>瓶頸：流動性疑慮壓抑估值，Broadcom 財報佳仍被壓回 → 解法：聯準會買短債釋訊號 → 新瓶頸：市場若不買單，修正可能深化（預測，下週驗證）。</li></ul>
-<h3>C. 跨集連線</h3><ul><li>EP721 談美國調查晶片流向、ODM 出貨暫停與買賣／寄售模式的生存差異（二手）；EP722 的只租不賣是同一條終端管控線的下一步，從查出貨進到改所有權。</li><li>EP721 已提資金生存與恐慌盤交付（二手）；EP722 的 Nscale 斷鏈把資金問題從供應鏈端推到算力租賃端，驗證槓桿層先出事。</li></ul>
+<h3>A. 一條主軸</h3><p>本集主軸是「需求還在、買家與成本結構在洗牌」：記憶體與零組件漲滿讓資本支出報酬率被重估，Neo Cloud 融資斷鏈讓稀缺的土地電力可能流向巨頭，輝達用租賃模式回應合規，CSP 砍零組件但不砍機櫃。主持人因此短線當空方市、長線不做空，把勝負交給部位大小與下週流動性訊號的市場反應。</p>
+<h3>B. 瓶頸 → 解法 → 新瓶頸</h3><ul><li>瓶頸一：記憶體與零組件漲到滿 → 解法是 CSP 修正 double booking、調回合理備料 → 新瓶頸是供應鏈議價力下降（進行中，受害者為零組件廠）。</li><li>瓶頸二：Neo Cloud 融資斷鏈 → 解法是巨頭接手許可土地電力 → 新瓶頸是買家集中化、供應商更難談溢價（進行中，受惠巨頭、受害供應鏈）。</li><li>瓶頸三：晶片流向審查 → 解法是輝達只租不賣保留所有權 → 新瓶頸是租賃資產掛帳與毛利率重算（已宣布、細節待公布）。</li><li>瓶頸四：融資與流動性疑慮 → 解法是 Fed 重啟 RMP 買短債 → 新瓶頸是若市場不反攻，代表疑慮比流動性更深（下週驗證）。</li></ul>
+<h3>C. 跨集連線</h3><ul><li>對照 EP721（二手筆記）：上集談供應鏈調查若要求暫停出貨，誰先墊錢、客戶是巨頭還是 Neo Cloud 決定誰撐得住；本集 Nscale 事件正是同一框架的實例，融資弱的買家先出事。</li><li>對照 EP721（二手筆記）：上集說資金調節是關鍵中的關鍵、便宜區要挑近一兩季能交成績的公司；本集縮小多方、不上空單與 Broadcom 財報好卻不漲，延續了部位與基本面錯位的討論。</li></ul>
 <h3>D. 如果成立，還必須看到什麼？</h3>
-<p>核心判斷：這是融資與成本的優勝劣汰，不是 AI 需求崩落。</p>
-<ul><li>高階算力價格維持上漲、低階才降價的分層格局延續。</li><li>CSP 整機櫃預測台數不下修，砍單只停在零組件與庫存調整。</li><li>Nscale 資產或園區由巨頭接手、融資在 2027 年第一季前後落地。</li></ul>
-<p>反證條件：若機櫃台數開始下修、高階算力同步降價、或反彈季線再破底且聯準會訊號無效，則需求崩落劇本成立，應改用 2022 年式防守。</p>
+<p>核心判斷：這是戰場整理而非 AI 需求崩塌，機櫃需求與高階算力價格仍在，洗牌的是買家與零組件備料。</p>
+<ul><li>CSP 機櫃 forecast 後續維持不變，晶片、封裝、載板訂單沒有跟著下修。</li><li>Nscale 土地電力與設備有巨頭或其他買家接手，融資在 2027 年第一季前後有進展而非連環倒閉。</li><li>Fed RMP 訊號後市場出現反攻，Broadcom 等基本面強的股票不再財報好也被壓回。</li></ul>
+<p>反證條件：若機櫃台數也開始下修、更多 Neo Cloud 連環倒閉且無人接手、或 RMP 後市場毫無反應，就要把判斷從整理改為更深的空方格局，原本不上空單的前提需要重估。</p>
 <h2>用數字看懂</h2>
-<h3>記憶體占三成多：漲價如何吃掉整體預算？</h3>
-<table><tr><th>項目</th><th>金額（假設）</th><th>說明</th></tr><tr><td>AI 採購總額</td><td>100</td><td>假設單位</td></tr><tr><td>其中記憶體</td><td>30</td><td>占三成</td></tr><tr><td>記憶體再漲 20％</td><td>36</td><td>30 × 1.2</td></tr><tr><td>新總額</td><td>106</td><td>其他不變</td></tr></table>
-<ul><li>記憶體增額 = 30 × 20％ = 6。</li><li>總額由 100 升至 106，整體被推高 6％。</li><li>占比愈高，單一零組件漲價對總預算的槓桿愈大。</li></ul>
-<p><strong>如何解讀：</strong>三成占比意味記憶體不再是配角：它的漲幅直接決定資本支出要加碼多少、或排擠多少其他設備，這正是報酬率質疑的算術來源。</p>
-<p class="meta">節目稱三成多；公開研究估 2026 年約三成、2027 年約 36％，口徑為資料中心投資占比。</p>
-<h3>Nscale 園區：租賃曝險相對總投資多大？</h3>
-<table><tr><th>項目</th><th>數字</th><th>說明</th></tr><tr><td>規劃容量</td><td>8 GW</td><td>多期開發</td></tr><tr><td>資本投入</td><td>逾 690 億美元</td><td>公司規劃</td></tr><tr><td>每 GW 投入</td><td>約 86.25 億美元</td><td>690 ÷ 8</td></tr><tr><td>Dell 租賃租金</td><td>約 25.4 億美元</td><td>初始期</td></tr></table>
-<ul><li>每 GW 投入 = 690 ÷ 8 = 86.25 億美元。</li><li>Dell 租賃相對總投入 = 25.4 ÷ 690 ≈ 3.68％。</li><li>占比不大，但停工延後設備部署與付款，訊號大於金額。</li></ul>
-<p><strong>如何解讀：</strong>曝險金額本身不是系統性數字，市場賣的是「融資模式是否還走得通」；一家停工會讓所有槓桿型業者的資金成本被重新定價。</p>
-<p class="meta">路透報導數字：園區 8 GW、資本投入逾 690 億美元；Dell 設備租賃初始期租金約 25.4 億美元。</p>
-<h3>聯準會買短債：100 億美元為什麼是訊號而非金額？</h3>
-<table><tr><th>項目</th><th>金額</th><th>占總持有</th></tr><tr><td>RMP 買短債</td><td>100 億美元</td><td>約 0.149％</td></tr><tr><td>到期再投資</td><td>124 億美元</td><td>—</td></tr><tr><td>合計購買</td><td>224 億美元</td><td>約 0.334％</td></tr><tr><td>總持有</td><td>約 6.7 兆美元</td><td>100％</td></tr></table>
-<ul><li>100 億 ÷ 6.7 兆 = 100 ÷ 67,000 ≈ 0.149％。</li><li>合計 224 億 ÷ 67,000 億 ≈ 0.334％。</li><li>金額占比極小，作用在儲備水位與政策訊號。</li></ul>
-<p><strong>如何解讀：</strong>這驗證主持人的說法：規模不大、訊號強。看點是市場反應與後續規模是否擴大，而非首月買了多少。</p>
-<p class="meta">紐約聯準會 2026 年 12 月 14 日至 2027 年 1 月 14 日 RMP 約 100 億美元，另加再投資 124 億美元；總持有約 6.7 兆美元。</p>
-<h3>Broadcom 財報佳卻被壓回：AI 占比多高？</h3>
-<table><tr><th>期間</th><th>總營收</th><th>AI 營收</th><th>AI 占比</th></tr><tr><td>FY2026 Q4 實際</td><td>354.42 億美元</td><td>223 億美元</td><td>約 62.9％</td></tr><tr><td>FY2027 Q1 指引</td><td>約 387 億美元</td><td>約 260 億美元</td><td>約 67.2％</td></tr></table>
-<ul><li>223 ÷ 354.42 ≈ 62.9％。</li><li>260 ÷ 387 ≈ 67.2％。</li><li>2027 會計年度 AI 指引由 1,150 億上修至 1,250 億美元，增幅約 8.7％。</li></ul>
-<p><strong>如何解讀：</strong>基本面指引上修、股價仍被壓回，說明當下定價的主因是流動性與部位，而非單一公司業績，這正是主持人等聯準會訊號的理由。</p>
-<p class="meta">二手整理公司財報：2026 會計年度第四季營收 354.42 億美元、AI 半導體營收 223 億美元；下季指引營收約 387 億、AI 約 260 億美元。</p>
+<h3>Broadcom AI 營收占比：財報多好、市場為何不買帳？</h3>
+<table><tr><th>項目</th><th>數字</th></tr><tr><td data-label="項目">Q4 總營收</td><td data-label="數字">354.42 億美元，年增 97%</td></tr><tr><td data-label="項目">Q4 AI 半導體營收</td><td data-label="數字">223 億美元，年增 245%</td></tr><tr><td data-label="項目">AI 占總營收</td><td data-label="數字">約 62.9%</td></tr><tr><td data-label="項目">Non-GAAP EPS</td><td data-label="數字">3.91 美元，年增 100%</td></tr><tr><td data-label="項目">Q1 FY2027 營收指引</td><td data-label="數字">約 387 億美元，年增約 100%</td></tr></table>
+<ul><li>AI 占比＝223 ÷ 354.42＝0.629，約 62.9%。</li><li>總營收年增驗算：354.42 ÷ 180.15－1＝0.967，約 97%，與新聞稿一致。</li><li>指引季增：387 ÷ 354.42－1＝0.092，約季增 9.2%。</li></ul>
+<p><strong>如何解讀：</strong>AI 已占 Broadcom 營收六成以上且指引續強，基本面無疑強勁；股價仍盤整半年，正是主持人說基本面暫時換不到報酬的例證，問題在估值與情緒不在訂單。</p>
+<p class="meta">公司新聞稿數字，2026 年 12 月 9 日公布，第四季截至 2026 年 11 月 1 日。</p>
+<h3>RMP 規模有多小：訊號大於金額</h3>
+<table><tr><th>項目</th><th>數字</th></tr><tr><td data-label="項目">RMP 購債</td><td data-label="數字">約 100 億美元</td></tr><tr><td data-label="項目">再投資購買</td><td data-label="數字">約 124 億美元</td></tr><tr><td data-label="項目">銀行準備金（12 月 9 日）</td><td data-label="數字">約 3.04 兆美元</td></tr><tr><td data-label="項目">RMP 占準備金</td><td data-label="數字">約 0.33%</td></tr></table>
+<ul><li>RMP 占比＝100 億 ÷ 30,400 億＝0.0033，約 0.33%。</li><li>合計買債＝100＋124＝224 億美元，但再投資部分不新增準備金。</li></ul>
+<p><strong>如何解讀：</strong>金額相對準備金極小，印證主持人國安基金式比喻：重點是官方表態對症流動性疑慮，市場買不買帳才是資訊。</p>
+<p class="meta">紐約 Fed 計畫數字經媒體報導，期間 2026 年 12 月 14 日至 2027 年 1 月 14 日。</p>
+<h3>記憶體占三成：成本結構怎麼壓報酬率</h3>
+<table><tr><th>情境</th><th>記憶體成本</th><th>其他成本</th><th>總採購</th></tr><tr><td data-label="情境">原假設</td><td data-label="記憶體成本">20</td><td data-label="其他成本">80</td><td data-label="總採購">100</td></tr><tr><td data-label="情境">漲價後</td><td data-label="記憶體成本">35</td><td data-label="其他成本">80</td><td data-label="總採購">115</td></tr><tr><td data-label="情境">占比</td><td data-label="記憶體成本">30.4%</td><td data-label="其他成本">69.6%</td><td data-label="總採購">—</td></tr></table>
+<ul><li>漲價後占比＝35 ÷ 115＝0.304，約三成。</li><li>總採購增加＝115 ÷ 100－1＝15%，同樣算力要多花一成半。</li></ul>
+<p><strong>如何解讀：</strong>當單一零組件吃掉三成預算，巨頭必須重估每單位算力的回收期，這就是市場從慶祝漲價轉向質疑報酬率的轉折點。</p>
+<p class="meta">節目轉述市場說法（二手），以下為示意驗算，非公司公告。</p>
 <h2>練習題</h2>
-<div class="box"><strong>1.</strong> 某 CSP 年度 AI 採購預算 1,000 億美元，記憶體占 30％。若記憶體價格再漲 25％、其他不變，總預算要變多少？若預算凍結，其他項目要被排擠多少？<br><strong>答：</strong>記憶體原為 300 億，漲 25％後為 375 億，增額 75 億；總預算需升至 1,075 億美元。若凍結在 1,000 億，其他項目由 700 億降至 625 億，被排擠 75 億、約 10.7％（75 ÷ 700）。</div>
-<div class="box"><strong>2.</strong> 判斷題：Nscale 停工後 Dell 跌 7％，能否直接推論 AI 算力需求崩落？用本集框架列兩個要先查的指標。<br><strong>答：</strong>不能。先查高階算力價格是否同步下跌（本集稱仍漲價、降價的是五千卡以下低階），再查 CSP 整機櫃預測台數是否下修（本集稱不變）。兩者未惡化前，事件屬融資層優勝劣汰而非需求崩落。</div>
-<h2>後續追蹤</h2><table><tr><th>#</th><th>指標</th><th>門檻</th><th>到期</th><th>資料來源</th><th>節目觀點</th><th>信心</th></tr><tr><td>1</td><td>Nscale Monarch 園區融資與復工</td><td>實際在 2027 年第一季完成融資並復工＝斷鏈屬個案；延宕或出售園區＝Neo Cloud 融資模式全面受壓</td><td>2027 年第一季（公司預期融資完成時點）</td><td>公司聲明／路透後續報導</td><td>就算倒下也有人接手，巨頭受惠於釋放的土地電力</td><td>中</td></tr><tr><td>2</td><td>聯準會 RMP 後續規模與市場反應</td><td>實際擴大購買且股市止穩＝流動性訊號有效；維持小額且市場無反應＝主持人所稱令人害怕的情境</td><td>2026 年 12 月下旬至 2027 年 1 月中旬（首輪購買期）</td><td>紐約聯準會公告／路透</td><td>規模不大、訊號強，對症融資與流動性疑慮</td><td>中</td></tr><tr><td>3</td><td>CSP 整機櫃預測台數</td><td>實際維持不變＝砍單屬零組件庫存調整；開始下修台數＝需求崩落反證成立</td><td>下一季供應鏈調查／財報季</td><td>供應鏈調查／公司財報</td><td>機櫃不變、零組件下修，與中國算力被封後互接有關</td><td>中低</td></tr><tr><td>4</td><td>NVIDIA 只租不賣的入帳揭露</td><td>實際租賃資產掛本體且毛利率受壓＝估值口徑重算；由子公司持有＝影響有限、偏宣示</td><td>下一季財報（揭露租賃安排時）</td><td>NVIDIA 財報／法說</td><td>東南亞占比最多約兩成，整體影響有限</td><td>中</td></tr><tr><td>5</td><td>記憶體占 AI 採購比重</td><td>實際升向 36％＝成本壓力續增、報酬率質疑加深；回落至三成以下＝漲價壓力緩解</td><td>2027 年產業研究更新時</td><td>Deloitte／SemiAnalysis 研究</td><td>三成多是本波修正的成本面主因</td><td>中</td></tr></table>
+<div class="box"><strong>1.</strong> 某 CSP 原本機櫃 forecast 100 台、每台零組件備料 1.2 套（double booking），後來零組件訂單砍到 1.0 套但機櫃仍 100 台。零組件訂單降幅多少？終端需求降幅多少？<br><strong>答：</strong>零組件訂單由 120 套降到 100 套，降幅＝20÷120＝16.7%。機櫃台數不變，終端需求降幅為 0%。這正是本集分層看砍單的重點。</div>
+<div class="box"><strong>2.</strong> 若輝達東南亞算力占 20%，且租賃模式使該部分毛利率由 75% 降到 50%（假設），其他 80% 維持 75%，整體毛利率變多少？<br><strong>答：</strong>整體毛利率＝0.8×75%＋0.2×50%＝60%＋10%＝70%，下降 5 個百分點。假設數字僅供理解資產掛帳的影響方向，非公司指引。</div>
+<h2>拆公司財報</h2>
+<p>選 Broadcom 是因為它是本集基本面與股價錯位的代表：主持人明說財報非常好、符合甚至超過預期，股價卻盤整半年。拆它的財報能驗證錯位不在訂單。</p>
+<div class="box"><strong>營收近翻倍</strong><br>Q4 FY2026 營收 354.42 億美元，年增 97%；全年 1,065.31 億美元，年增 67%，公司新聞稿公布。</div>
+<div class="box"><strong>AI 是絕對引擎</strong><br>AI 半導體營收 223 億美元，年增 245%，占總營收約 62.9%；半導體部門營收 265.3 億美元。</div>
+<div class="box"><strong>獲利同步翻倍</strong><br>Non-GAAP EPS 3.91 美元，年增 100%；GAAP EPS 3.22 美元，GAAP 淨利約 157.2 億美元。</div>
+<div class="box"><strong>指引續強</strong><br>Q1 FY2027 營收指引約 387 億美元、年增約 100%，AI 半導體營收預期 260 億美元。</div>
+<div class="box"><strong>現金流強勁</strong><br>Q4 營運現金流約 143 億美元，自由現金流約 133 億美元，約占營收 38%（新聞稿轉述）。</div>
+<h3>還不知道什麼</h3><ul><li>AI 客戶集中度與客製 ASIC 訂單能見度到哪一季？</li><li>記憶體與零組件漲價會不會壓縮其客戶的資本支出意願？</li><li>股價盤整是估值過高還是流動性情緒，何時基本面重新被定價？</li></ul>
+<h2>後續追蹤</h2><table><tr><th>#</th><th>指標</th><th>門檻</th><th>到期</th><th>資料來源</th><th>節目觀點</th><th>信心</th></tr><tr><td data-label="#">1</td><td data-label="指標">CSP 機櫃 forecast 是否下修</td><td data-label="門檻">實際維持不變＝整理假設成立；開始下修＝需求崩塌警訊</td><td data-label="到期">未來幾週供應鏈消息與下季財報</td><td data-label="資料來源">公司財報／供應鏈報導</td><td data-label="節目觀點">機櫃不變、只砍零組件是戰場整理</td><td data-label="信心">中</td></tr><tr><td data-label="#">2</td><td data-label="指標">Nscale 融資進展</td><td data-label="門檻">2027 年第一季融資關閉＝事件化解；連環倒閉無人接手＝泡沫警訊</td><td data-label="到期">2027 年第一季（公司預期）</td><td data-label="資料來源">Reuters／公司聲明</td><td data-label="節目觀點">巨頭可接手土地電力，對產業中性</td><td data-label="信心">中</td></tr><tr><td data-label="#">3</td><td data-label="指標">輝達租賃資產掛帳方式</td><td data-label="門檻">掛子公司＝估值衝擊小；掛本體且毛利率明顯下滑＝估值重算</td><td data-label="到期">未來幾週細節公布</td><td data-label="資料來源">輝達公告／財報</td><td data-label="節目觀點">偏宣示，但帳掛哪值得關注</td><td data-label="信心">中</td></tr><tr><td data-label="#">4</td><td data-label="指標">Fed RMP 後市場反應</td><td data-label="門檻">出現反攻＝流動性訊號有效；毫無反應＝疑慮更深、令人擔心</td><td data-label="到期">2026 年 12 月下旬</td><td data-label="資料來源">紐約 Fed 操作／市場走勢</td><td data-label="節目觀點">像國安基金護盤，期待帶動反攻</td><td data-label="信心">中</td></tr><tr><td data-label="#">5</td><td data-label="指標">Broadcom 股價是否脫離盤整</td><td data-label="門檻">財報後站穩上漲＝基本面重新定價；續被壓回＝失效期延長</td><td data-label="到期">2027 年 2 月下旬（Q1 FY2027 財報）</td><td data-label="資料來源">Broadcom 財報</td><td data-label="節目觀點">基本面好但短期不一定有報酬</td><td data-label="信心">中低</td></tr></table>
 <h2>小測驗：答案與詳解</h2>
-<h3>1. 主持人季線壓頭卻不放空，核心理由是什麼？</h3><ul>
-<li><strong>答案：</strong>奇點情境下新突破時點不可測，做空賠率不對稱；改用縮小多單部位表達謹慎。</li>
-<li><strong>詳解：</strong>見主題一名詞卡 Singularity 與部位大小：方向與倉位分離。</li>
-<li><strong>常見錯誤：</strong>誤讀為無條件看多，或以為他否認技術面壓力。</li>
+<h3>1. CSP 砍單但機櫃 forecast 不變，主持人的解讀是什麼？</h3><ul>
+<li><strong>答案：</strong>比較像 double booking 備料修正與中國庫存接手，而非終端需求崩塌。</li>
+<li><strong>詳解：</strong>見主題三名詞卡 Double booking：訂單下修要分層，機櫃台數才是需求證據。</li>
+<li><strong>常見錯誤：</strong>把零組件訂單降幅直接等同 AI 需求降幅。</li>
 </ul>
-<h3>2. Nscale 停工為何被解讀為巨頭利多、供應鏈利空？</h3><ul>
-<li><strong>答案：</strong>倒下者釋放土地、電力、許可證給有資金的巨頭接手；供應商少了買家、議價力下降，且面臨訂單延後與租賃曝險。</li>
-<li><strong>詳解：</strong>見主題二結構圖與 Neo Cloud 名詞卡。</li>
-<li><strong>常見錯誤：</strong>把單一融資事件直接等同算力需求消失。</li>
+<h3>2. Nscale 倒下為何對巨頭可能是好事、對供應鏈卻是壞事？</h3><ul>
+<li><strong>答案：</strong>巨頭可接手稀缺的許可、土地、電力；供應鏈則少了搶貨買家，議價力下降。</li>
+<li><strong>詳解：</strong>見主題二拼故事：同一事件對不同環節方向相反。</li>
+<li><strong>常見錯誤：</strong>把產業中性誤讀成所有公司都利多。</li>
 </ul>
-<h3>3. 聯準會買 100 億美元短債，為何說是訊號而非金額？</h3><ul>
-<li><strong>答案：</strong>相對約 6.7 兆美元總持有僅約 0.149％，作用在儲備水位與流動性表態，屬技術性 RMP、非量化寬鬆。</li>
-<li><strong>詳解：</strong>見用數字看懂第三題與 RMP 名詞卡。</li>
-<li><strong>常見錯誤：</strong>把 RMP 誤解為降息或量化寬鬆重啟。</li>
+<h3>3. 輝達只租不賣，主持人最在意的財務問題是什麼？</h3><ul>
+<li><strong>答案：</strong>租賃資產掛在輝達本體還是子公司，因為這決定毛利率、財務架構與估值是否要重算。</li>
+<li><strong>詳解：</strong>見主題二名詞卡只租不賣；東南亞占比最多約兩成，影響有限但要追蹤。</li>
+<li><strong>常見錯誤：</strong>只看合規宣示，忽略收入認列與折舊的會計影響。</li>
 </ul>
-<h2>本集金句</h2><div class="box">你現在的痛都只是小痛，恭喜你，未來只會更痛。</div>
+<h2>附錄：財務口徑與算式</h2>
+<h3>Broadcom 2026 會計年度第四季（截至 2026 年 11 月 1 日，2026 年 12 月 9 日公布）</h3>
+<table><tr><th>項目</th><th>數字</th></tr><tr><td data-label="項目">總營收</td><td data-label="數字">354.42 億美元（年增 97%）</td></tr><tr><td data-label="項目">AI 半導體營收</td><td data-label="數字">223 億美元（年增 245%）</td></tr><tr><td data-label="項目">半導體部門營收</td><td data-label="數字">265.3 億美元（年增約 140%）</td></tr><tr><td data-label="項目">基礎設施軟體營收</td><td data-label="數字">89.1 億美元（年增約 28%）</td></tr><tr><td data-label="項目">GAAP EPS／Non-GAAP EPS</td><td data-label="數字">3.22 美元／3.91 美元</td></tr><tr><td data-label="項目">全年營收</td><td data-label="數字">1,065.31 億美元（年增 67%）</td></tr><tr><td data-label="項目">Q1 FY2027 指引</td><td data-label="數字">營收約 387 億美元，AI 約 260 億美元</td></tr></table>
+<p class="meta">AI 占比＝223÷354.42≈62.9%；總營收年增＝354.42÷180.15－1≈96.7%，與新聞稿 97% 一致。數字來自公司新聞稿經媒體轉載。</p>
+<h2>本集金句</h2><div class="box">一般壓力都是很真實的，支撐是假的，壓力是真的。</div>
 <h2>資料來源與聲明</h2>
-<ul><li><a href="https://player.soundon.fm/p/954689a5-3096-43a4-a80b-7810b219cef3/episodes/8787d9d0-f781-4f17-8260-a4db2c62a89f">SoundOn：Gooaye 股癌 EP722 集數頁面與音檔（2026-12-12）</a></li><li><a href="https://tinboker.com/episode/Gooaye_f731057577b9b56a">TinBoker：EP722 章節時間與重點整理（2026-12-12）（二手）</a></li><li><a href="https://pod-summarist.pages.dev/episodes/gooaye股癌/ep722">Pod Summarist：EP722 重點摘要（2026-12-12）（二手）</a></li><li><a href="https://www.reuters.com/business/dell-shares-slide-nscale-financing-woes-put-ai-data-center-project-hold-2026-12-11/">Reuters：Dell shares slide as Nscale financing woes put AI data center project on hold（2026-12-11）</a></li><li><a href="https://www.reuters.com/business/ny-fed-restart-reserve-management-purchases-2026-12-11/">Reuters：NY Fed to restart reserve management purchases（2026-12-11）</a></li><li><a href="https://www.deloitte.com/us/en/insights/industry/technology/why-memory-chip-crunch-is-greater-than-expected.html">Deloitte Insights：Memory chip crunch greater than expected（2026-12）</a></li><li><a href="https://pbxscience.com/nvidia-to-lease-not-sell-vera-rubin-ai-systems-to-regional-cloud-providers/">PBX Science：Nvidia to Lease, Not Sell, Vera Rubin AI Systems to Regional Cloud Providers（2026-12-11）（二手）</a></li><li><a href="https://www.moatpedia.com/en/earnings/broadcom-q4-fy2026-results/">Moatpedia：Broadcom Q4 FY2026 Earnings（2026-12-09 財報整理）（二手）</a></li><li><a href="https://getrealpha.com/en/blog/gooaye-2026-12-09-ep721/">Realpha：Notes on Gooaye EP721（2026-12-09）（二手）</a></li></ul>
-<h3>待查事項</h3><ul><li>（待查）原句與時間依音檔自動轉錄核對，專有名詞經人工校正；逐字用字仍可能與原音有小差異。</li><li>（待查）TinBoker 將 Nscale 誤寫為 Unscale，且標記台積電本集看多，節目正文未展開，未採用該標記。</li><li>（待查）民主黨資料中心改革與 GDP 跌至 1％以下為節目說法，未查到對應法案文本核實。</li><li>（待查）CSP 砍單與機櫃台數為主持人供應鏈情報，未見公開原始數據核實。</li><li>（待查）Broadcom 財報數字依二手整理公司財報，未直接查閱公司新聞稿原文。</li></ul>
-<p>本講義為產業學習整理，內容包含節目觀點、公開資料與整理者推估，不構成任何投資建議；公司地圖與追蹤清單不是買賣名單。</p><script>(function(){var b=document.getElementById('theme-toggle');function label(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀️ 淺色':'🌙 深色';b.setAttribute('aria-pressed',d?'true':'false');}label();b.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark';var n=d?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('gooaye-theme',n);}catch(e){}label();});})();</script></body></html>
+<ul><li><a href="https://player.soundon.fm/p/954689a5-3096-43a4-a80b-7810b219cef3/episodes/8787d9d0-f781-4f17-8260-a4db2c62a89f">SoundOn：Gooaye 股癌 EP722 集數頁面（2026-12-12）</a></li><li><a href="https://digitalgarden-five-azure.vercel.app/gooaye-transcripts/ep722/">Digital Garden：EP722 逐字稿（2026-12-12）（二手）</a></li><li><a href="https://yasac.substack.com/p/ep722">呀沙係・引力：股癌自動筆記 EP722（2026-12-12）（二手）</a></li><li><a href="https://vocus.cc/article/6b1d2d01fd897800015e6c55">癌粉（方格子）：EP722 重點整理（2026-12-12）（二手）</a></li><li><a href="https://tinboker.com/episode/Gooaye_f731057577b9b56a">TinBoker：EP722 章節時間與重點整理（2026-12-12）（二手）</a></li><li><a href="https://pod-summarist.pages.dev/episodes/gooaye股癌/ep722">Pod Summarist：EP722 重點摘要（2026-12-12）（二手）</a></li><li><a href="https://www.channelnewsasia.com/business/dell-shares-slide-nscale-financing-woes-put-ai-data-center-project-hold-6711061">Channel News Asia（Reuters）：Dell shares slide as Nscale financing woes put AI data center project on hold（2026-12-11）</a></li><li><a href="https://www.businesstimes.com.sg/companies-markets/fed-restarts-reserve-management-buying-eye-year-end">Business Times：Fed restarts reserve management buying（2026-12-11）</a></li><li><a href="https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china?module=top_story&amp;pgtype=homepage">SCMP：Nvidia to lease, not sell, Vera Rubin AI systems（2026-12-11）</a></li><li><a href="https://finviz.com/news/431954/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend">Broadcom 公司新聞稿（Finviz 轉載）：Q4 FY2026 財報（2026-12-09）</a></li><li><a href="https://getrealpha.com/en/blog/gooaye-2026-12-09-ep721/">Realpha：Notes on Gooaye EP721（2026-12-09）（二手）</a></li></ul>
+<h3>待查事項</h3><ul><li>記憶體占 AI 採購三成多、毛利八九十趴為節目轉述市場說法，未找到公司公告逐項核實（待查）。</li><li>CSP 砍零組件、機櫃不變為主持人市場情報，未有 CSP 官方公告證實（待查）。</li><li>輝達租賃資產最終掛帳主體與租賃定價、年限未公布，節目說法為了解後推測（待查）。</li><li>民主黨資料中心改革內容與 AI 占 GDP 成長比例未逐項查證官方文本（待查）。</li><li>逐字稿為公開非官方 AI 逐字稿，未逐句聽校，專有名詞與數字引用前宜回查音檔（待查）。</li></ul>
+<p>本講義為產業學習整理，內容包含節目觀點、公開資料與整理者推估，不構成任何投資建議；公司地圖與追蹤清單不是買賣名單。</p>{THEME_SCRIPT}</body></html>

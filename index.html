@@ -10,22 +10,24 @@ pre{overflow-x:auto;max-width:100%}
  body{padding:18px 14px 48px;font-size:16px;line-height:1.7}
  h1{font-size:23px}h2{font-size:20px;margin-top:32px}h3{font-size:17px;margin-top:22px}
  .box,.warn,.card{padding:12px}
- table{display:block;width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:14px}
- th,td{padding:7px 8px;min-width:110px}
+ table,tbody,tr,td{display:block;width:100%}
+ table{border:0;font-size:14px}
+ tr{border:1px solid #d5e0ec;border-radius:10px;padding:6px 10px;margin:0 0 12px;background:#fff}
+ tr:first-child{display:none}
+ td{border:0;border-bottom:1px solid #e6eef7;padding:7px 2px;min-width:0}
+ td:last-child{border-bottom:0}
+ td::before{content:attr(data-label);display:block;font-weight:700;color:#0b2e59;font-size:13px;margin-bottom:2px}
  .card a{font-size:18px}
 }
 @media (max-width:420px){
  body{padding:14px 12px 40px}
  h1{font-size:21px}h2{font-size:19px}
  ul,ol{padding-left:20px}
- th,td{min-width:96px}
 }
-
 /* Dark / light theme */
 :root{color-scheme:light}
 html[data-theme="dark"]{color-scheme:dark}
 #theme-toggle{position:fixed;top:14px;right:14px;z-index:999;padding:8px 14px;border-radius:999px;border:1px solid #b9cfe6;background:#eef4fb;color:#0b2e59;font-size:14px;font-weight:600;cursor:pointer;box-shadow:0 2px 8px rgba(11,46,89,.15)}
-#theme-toggle:hover{filter:brightness(.97)}
 html[data-theme="dark"] body{background:#0f1722;color:#dce6f2}
 html[data-theme="dark"] h1,html[data-theme="dark"] h2{color:#9fc6f2}
 html[data-theme="dark"] h2{border-bottom-color:#2f6fb3}
@@ -38,10 +40,25 @@ html[data-theme="dark"] th,html[data-theme="dark"] td{border-color:#2c425c}
 html[data-theme="dark"] tr:nth-child(even) td{background:#142236}
 html[data-theme="dark"] a{color:#8fc1f5}
 html[data-theme="dark"] .card{border-color:#2c425c;background:#121f30}
-html[data-theme="dark"] #theme-toggle{background:#1b3350;color:#dceeff;border-color:#35597f;box-shadow:0 2px 8px rgba(0,0,0,.4)}
-@media (max-width:720px){#theme-toggle{top:10px;right:10px;padding:7px 12px;font-size:13px}}
+html[data-theme="dark"] #theme-toggle{background:#1b3350;color:#dceeff;border-color:#35597f}
+@media (max-width:720px){
+ #theme-toggle{top:10px;right:10px;padding:7px 12px;font-size:13px}
+ html[data-theme="dark"] tr{background:#121f30;border-color:#2c425c}
+ html[data-theme="dark"] td{border-bottom-color:#2c425c;background:transparent}
+ html[data-theme="dark"] td::before{color:#9fc6f2}
+}
+@media print{
+ #theme-toggle{display:none!important}
+ html[data-theme="dark"] body{background:#fff!important;color:#1a2a3a!important}
+ html[data-theme="dark"] h1,html[data-theme="dark"] h2{color:#0b2e59!important}
+ html[data-theme="dark"] h3,html[data-theme="dark"] h4{color:#14508c!important}
+ html[data-theme="dark"] .box{background:#eef4fb!important;color:#1a2a3a!important}
+ html[data-theme="dark"] th{background:#e8f0f9!important;color:#0b2e59!important}
+ html[data-theme="dark"] td,html[data-theme="dark"] tr{background:#fff!important;color:#1a2a3a!important}
+ html[data-theme="dark"] a{color:#14508c!important}
+}
 </style><script>(function(){try{var t=localStorage.getItem('gooaye-theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script></head><body><button id="theme-toggle" type="button" aria-label="切換深色或淺色主題">🌙 深色</button><h1>Gooaye 股癌 Podcast 重點講義</h1><p class="meta">累積全部集數完整講義整理（共 8 集）</p>
-<div class="card"><a href="ep722.html">EP722 | 🦦（初版）</a><p class="meta">2026-12-12</p><p>回檔十幾％仍小部位做多：奇點信仰、Neo Cloud 融資斷鏈與注意力經濟</p></div>
+<div class="card"><a href="ep722.html">EP722 | 🦦</a><p class="meta">2026-12-12</p><p>季線下不做空：記憶體漲滿、Neo Cloud 融資斷鏈與零組件砍單，考驗 AI 信仰的部位管理</p></div>
 <div class="card"><a href="ep721.html">EP721 | 🌵</a><p class="meta">2026-12-09</p><p>AI 還債期先活下來：供應鏈調查若卡住台灣，誰墊最多現金誰最痛</p></div>
 <div class="card"><a href="ep720.html">EP720 | 🌰</a><p class="meta">2026-12-05</p><p>市場主軸換人：資金轉向衛星與軟體「渣男股」，先拉高現金、守住紀律再參與</p></div>
 <div class="card"><a href="ep719.html">EP719 | garmin run 21k 02:08:28</a><p class="meta">2026-12-02</p><p>跑完半馬後重讀巴菲特：厭倦停損，趁人道走廊把現金拉回 15–20%</p></div>
