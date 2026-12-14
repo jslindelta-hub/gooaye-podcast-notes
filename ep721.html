@@ -40,7 +40,44 @@ html[data-theme="dark"] a{color:#8fc1f5}
 html[data-theme="dark"] .card{border-color:#2c425c;background:#121f30}
 html[data-theme="dark"] #theme-toggle{background:#1b3350;color:#dceeff;border-color:#35597f;box-shadow:0 2px 8px rgba(0,0,0,.4)}
 @media (max-width:720px){#theme-toggle{top:10px;right:10px;padding:7px 12px;font-size:13px}}
-</style><script>(function(){try{var t=localStorage.getItem('gooaye-theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script></head><body><button id="theme-toggle" type="button" aria-label="切換深色或淺色主題">🌙 深色</button>
+</style><script>(function(){try{var t=localStorage.getItem('gooaye-theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
+<style id="font-size-style">
+:root{--font-scale:1}
+html[data-font="small"]{--font-scale:.9}
+html[data-font="medium"]{--font-scale:1}
+html[data-font="large"]{--font-scale:1.15}
+html[data-font="xlarge"]{--font-scale:1.3}
+body{font-size:calc(16px*var(--font-scale))}
+@media(min-width:721px){body{font-size:calc(17px*var(--font-scale))}}
+h1{font-size:calc(28px*var(--font-scale));padding-right:0}
+h2{font-size:calc(24px*var(--font-scale))}
+h3{font-size:calc(19px*var(--font-scale))}
+h4{font-size:calc(16px*var(--font-scale))}
+table{font-size:calc(15px*var(--font-scale))}
+.card a,.card-title{font-size:calc(20px*var(--font-scale))}
+.meta,.time{font-size:calc(14px*var(--font-scale))}
+#toolbar{position:fixed;top:14px;right:14px;z-index:999;display:flex;align-items:center;gap:8px;flex-wrap:nowrap}
+#theme-toggle{position:static}
+#font-control{display:flex;align-items:center;gap:2px;padding:4px 6px;border-radius:999px;border:1px solid #b9cfe6;background:#eef4fb;color:#0b2e59;box-shadow:0 2px 8px rgba(11,46,89,.15)}
+#font-control button{border:0;background:transparent;color:inherit;font-size:14px;font-weight:700;cursor:pointer;padding:4px 7px;border-radius:999px}
+#font-control button:disabled{opacity:.35;cursor:default}
+#font-label{font-size:13px;font-weight:600;min-width:2em;text-align:center}
+html[data-theme="dark"] #font-control{background:#1b3350;color:#dceeff;border-color:#35597f}
+@media(max-width:720px){
+ body{font-size:calc(16px*var(--font-scale));padding-top:64px}
+ h1{font-size:calc(23px*var(--font-scale))}h2{font-size:calc(20px*var(--font-scale))}h3{font-size:calc(17px*var(--font-scale))}
+ table{font-size:calc(14px*var(--font-scale))}
+ td::before{font-size:calc(13px*var(--font-scale))}
+ .card a,.card-title{font-size:calc(18px*var(--font-scale))}
+ #toolbar{top:10px;right:10px;gap:6px}
+ #font-control{padding:3px 4px}#font-control button{padding:3px 5px;font-size:13px}#font-label{font-size:12px;min-width:1.8em}
+ #theme-toggle{padding:7px 10px;font-size:13px}
+}
+@media(max-width:420px){h1{font-size:calc(21px*var(--font-scale))}h2{font-size:calc(19px*var(--font-scale))}}
+@media print{#toolbar{display:none!important}}
+</style>
+<script>(function(){try{var f=localStorage.getItem('random-notes-font');if(['small','medium','large','xlarge'].indexOf(f)<0)f='medium';document.documentElement.setAttribute('data-font',f);}catch(e){document.documentElement.setAttribute('data-font','medium');}})();</script>
+</head><body><div id="toolbar"><div id="font-control" aria-label="字體大小"><button id="font-minus" type="button" aria-label="縮小字體">A-</button><span id="font-label">中</span><button id="font-plus" type="button" aria-label="放大字體">A+</button></div><button id="theme-toggle" type="button" aria-label="切換深色或淺色主題">🌙 深色</button></div>
 <p><a href="index.html">← 回首頁</a></p><h1>EP721 | 🌵</h1>
 <p><strong>AI 還債期先活下來：供應鏈調查若卡住台灣，誰墊最多現金誰最痛</strong></p>
 <p class="meta">Gooaye 股癌・2026-12-09・<a href="https://player.soundon.fm/p/954689a5-3096-43a4-a80b-7810b219cef3/episodes/840da0e7-17d5-4437-a7f4-fbd900c181a7">原始節目</a></p>
@@ -173,4 +210,4 @@ html[data-theme="dark"] #theme-toggle{background:#1b3350;color:#dceeff;border-co
 <h2>資料來源與聲明</h2>
 <ul><li><a href="https://player.soundon.fm/p/954689a5-3096-43a4-a80b-7810b219cef3/episodes/840da0e7-17d5-4437-a7f4-fbd900c181a7">SoundOn：Gooaye 股癌 EP721 集數頁面（2026-12-09）</a></li><li><a href="https://tinboker.com/episode/Gooaye_c113d5b55cbd8354">TinBoker：EP721 重點、章節時間與長篇整理（2026-12-09）（二手）</a></li><li><a href="https://getrealpha.com/blog/gooaye-2026-12-09-ep721/">Realpha Blog：EP721 聽後心得（2026-12-10）（二手）</a></li><li><a href="https://cubelv.com/share/c9318deacf59b2acc6c4ae86/%E8%82%A1%E7%99%8C12%E6%9C%8810%E6%97%A5%E8%BF%BD%E8%B9%A4-ep721%E6%96%B0%E4%B8%8A%E6%9E%B6%E8%AB%87ai%E4%BE%9B%E6%87%89%E9%8F%88%E8%AA%BF%E6%9F%A5%E8%88%87%E8%B3%87%E9%87%91%E6%8E%A7%E7%AE%A1">CubeLV 股癌追蹤：EP721 談 AI 供應鏈調查與資金控管（2026-12-10）（二手）</a></li><li><a href="https://podscan.fm/podcasts/gooaye-gu-ai">Podscan：Gooaye 股癌 EP721 與開頭逐字稿（2026-12-09）（二手）</a></li><li><a href="https://news.ebc.net.tw/news/world/583541?from=webrelated_e&amp;utm_source=webrelated_e">東森新聞轉述紐約時報：輝達先進晶片伺服器流向中企、技嘉與美超微被點名（2026-12-02）（轉述）</a></li><li><a href="https://www.pocket.tw/school/articles/article-mwcxf765/">口袋學堂：廣達營收破兆與客戶供料、2026 年第三季數字（二手）</a></li><li><a href="https://www.ttv.com.tw/finance/view/1120261117068E2E6DD397C64669BE9ACF78D061CC8F6DBC/587">台視財經轉述 MoneyDJ：廣達 2026 年第三季財報（2026-11-11）（轉述）</a></li><li><a href="https://udn.com/news/story/7240/9881668?from=udn-ch1_breaknews-1-cate6-news">聯合新聞網：星艦第 15 次試飛與 2027 年發射指引（轉述）</a></li><li><a href="https://www.cna.com.tw/news/ahel/202612095001.aspx">中央社：國安基金全力維持台股穩定、沒有縮手（2026-12-09）</a></li><li><a href="https://tinboker.com/episode/Gooaye_97a3a6ce6a09a0c3">TinBoker：EP720 重點與章節（2026-12-05）（二手）</a></li></ul>
 <h3>待查事項</h3><ul><li>（待查）未取得本集完整逐字稿：Podscan 僅公開開頭約四分鐘逐字稿，本機無可用轉錄模型，故原句欄位與 quotes_back 依規格留空，導讀時間以 TinBoker 章節標記（二手）為準，未逐句核對音檔。</li><li>（待查）衛星發射節奏口徑衝突：節目筆記轉述為明年上半年每月一發、下半年每月兩發，公開報導轉述 SpaceX 指引為 2027 年每週一至兩發；需核對音檔原句與 SpaceX 原始指引，才能判斷主持人質疑的數字基礎。</li><li>（待查）廣達 2026 年第三季存貨、應收與營業現金流數字來自二手整理，未直接核對公司財報原文；客戶供料協商進度與適用機櫃世代亦待公司正式揭露。</li><li>（待查）國安基金「某日接走超高比例成交」為筆記轉述，未查到對應日期與比例的官方統計；公開資料僅確認國安基金 2026-12-08 表示全力維持穩定、沒有縮手（中央社）。</li><li>（待查）海外買方認為台灣零組件十幾倍本益比太貴、買方與長線資金縮手等說法為節目轉述的市場聽聞，無公開統計可核，僅作情緒面參考。</li></ul>
-<p>本講義為產業學習整理，內容包含節目觀點、公開資料與整理者推估，不構成任何投資建議；公司地圖與追蹤清單不是買賣名單。</p><script>(function(){var b=document.getElementById('theme-toggle');function label(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀️ 淺色':'🌙 深色';b.setAttribute('aria-pressed',d?'true':'false');}label();b.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark';var n=d?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('gooaye-theme',n);}catch(e){}label();});})();</script></body></html>
+<p>本講義為產業學習整理，內容包含節目觀點、公開資料與整理者推估，不構成任何投資建議；公司地圖與追蹤清單不是買賣名單。</p><script>(function(){var b=document.getElementById('theme-toggle');function label(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀️ 淺色':'🌙 深色';b.setAttribute('aria-pressed',d?'true':'false');}label();b.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark';var n=d?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('gooaye-theme',n);}catch(e){}label();});})();</script><script>(function(){var levels=['small','medium','large','xlarge'],labels=['小','中','大','特大'];var cur=document.documentElement.getAttribute('data-font');var i=levels.indexOf(cur);if(i<0)i=1;var minus=document.getElementById('font-minus'),plus=document.getElementById('font-plus'),label=document.getElementById('font-label');function apply(){document.documentElement.setAttribute('data-font',levels[i]);label.textContent=labels[i];minus.disabled=i===0;plus.disabled=i===levels.length-1;try{localStorage.setItem('random-notes-font',levels[i]);}catch(e){}}minus.addEventListener('click',function(){if(i>0){i--;apply();}});plus.addEventListener('click',function(){if(i<levels.length-1){i++;apply();}});apply();})();</script></body></html>

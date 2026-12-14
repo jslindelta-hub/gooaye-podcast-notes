@@ -68,7 +68,44 @@ html[data-theme="dark"] a.card:hover{border-color:#4a90d9;box-shadow:0 4px 16px 
 html[data-theme="dark"] a.card:focus-visible{outline-color:#8fc1f5}
 html[data-theme="dark"] .card-title{color:#8fc1f5}
 @media (max-width:720px){.card-title{font-size:18px}}
-</style><script>(function(){try{var t=localStorage.getItem('gooaye-theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script></head><body><button id="theme-toggle" type="button" aria-label="切換深色或淺色主題">🌙 深色</button><h1>Random 重點筆記</h1><p class="meta">重點筆記與講義整理（目前共 8 集）</p>
+</style><script>(function(){try{var t=localStorage.getItem('gooaye-theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
+<style id="font-size-style">
+:root{--font-scale:1}
+html[data-font="small"]{--font-scale:.9}
+html[data-font="medium"]{--font-scale:1}
+html[data-font="large"]{--font-scale:1.15}
+html[data-font="xlarge"]{--font-scale:1.3}
+body{font-size:calc(16px*var(--font-scale))}
+@media(min-width:721px){body{font-size:calc(17px*var(--font-scale))}}
+h1{font-size:calc(28px*var(--font-scale));padding-right:0}
+h2{font-size:calc(24px*var(--font-scale))}
+h3{font-size:calc(19px*var(--font-scale))}
+h4{font-size:calc(16px*var(--font-scale))}
+table{font-size:calc(15px*var(--font-scale))}
+.card a,.card-title{font-size:calc(20px*var(--font-scale))}
+.meta,.time{font-size:calc(14px*var(--font-scale))}
+#toolbar{position:fixed;top:14px;right:14px;z-index:999;display:flex;align-items:center;gap:8px;flex-wrap:nowrap}
+#theme-toggle{position:static}
+#font-control{display:flex;align-items:center;gap:2px;padding:4px 6px;border-radius:999px;border:1px solid #b9cfe6;background:#eef4fb;color:#0b2e59;box-shadow:0 2px 8px rgba(11,46,89,.15)}
+#font-control button{border:0;background:transparent;color:inherit;font-size:14px;font-weight:700;cursor:pointer;padding:4px 7px;border-radius:999px}
+#font-control button:disabled{opacity:.35;cursor:default}
+#font-label{font-size:13px;font-weight:600;min-width:2em;text-align:center}
+html[data-theme="dark"] #font-control{background:#1b3350;color:#dceeff;border-color:#35597f}
+@media(max-width:720px){
+ body{font-size:calc(16px*var(--font-scale));padding-top:64px}
+ h1{font-size:calc(23px*var(--font-scale))}h2{font-size:calc(20px*var(--font-scale))}h3{font-size:calc(17px*var(--font-scale))}
+ table{font-size:calc(14px*var(--font-scale))}
+ td::before{font-size:calc(13px*var(--font-scale))}
+ .card a,.card-title{font-size:calc(18px*var(--font-scale))}
+ #toolbar{top:10px;right:10px;gap:6px}
+ #font-control{padding:3px 4px}#font-control button{padding:3px 5px;font-size:13px}#font-label{font-size:12px;min-width:1.8em}
+ #theme-toggle{padding:7px 10px;font-size:13px}
+}
+@media(max-width:420px){h1{font-size:calc(21px*var(--font-scale))}h2{font-size:calc(19px*var(--font-scale))}}
+@media print{#toolbar{display:none!important}}
+</style>
+<script>(function(){try{var f=localStorage.getItem('random-notes-font');if(['small','medium','large','xlarge'].indexOf(f)<0)f='medium';document.documentElement.setAttribute('data-font',f);}catch(e){document.documentElement.setAttribute('data-font','medium');}})();</script>
+</head><body><div id="toolbar"><div id="font-control" aria-label="字體大小"><button id="font-minus" type="button" aria-label="縮小字體">A-</button><span id="font-label">中</span><button id="font-plus" type="button" aria-label="放大字體">A+</button></div><button id="theme-toggle" type="button" aria-label="切換深色或淺色主題">🌙 深色</button></div><h1>Random 重點筆記</h1><p class="meta">重點筆記與講義整理（目前共 8 集）</p>
 <a class="card" href="ep722.html" aria-label="閱讀 EP722 | 🦦"><span class="card-title">EP722 | 🦦</span><p class="meta">2026-12-12</p><p>季線下不做空：記憶體漲滿、Neo Cloud 融資斷鏈與零組件砍單，考驗 AI 信仰的部位管理</p></a>
 <a class="card" href="ep721.html" aria-label="閱讀 EP721 | 🌵"><span class="card-title">EP721 | 🌵</span><p class="meta">2026-12-09</p><p>AI 還債期先活下來：供應鏈調查若卡住台灣，誰墊最多現金誰最痛</p></a>
 <a class="card" href="ep720.html" aria-label="閱讀 EP720 | 🌰"><span class="card-title">EP720 | 🌰</span><p class="meta">2026-12-05</p><p>市場主軸換人：資金轉向衛星與軟體「渣男股」，先拉高現金、守住紀律再參與</p></a>
@@ -77,4 +114,4 @@ html[data-theme="dark"] .card-title{color:#8fc1f5}
 <a class="card" href="ep717.html" aria-label="閱讀 EP717 | 🦪"><span class="card-title">EP717 | 🦪</span><p class="meta">2026-11-25</p><p>漲價故事先熄火：黃仁勳復職穩住路線，push out 卻讓長料議價權翻面，先縮圈活下來</p></a>
 <a class="card" href="ep716.html" aria-label="閱讀 EP716 | 🍒"><span class="card-title">EP716 | 🍒</span><p class="meta">2026-11-21</p><p>流動性先死、基本面後談：股災裡活下來靠現金與低槓桿</p></a>
 <a class="card" href="ep715.html" aria-label="閱讀 EP715 | 🥐"><span class="card-title">EP715 | 🥐</span><p class="meta">2026-11-18</p><p>後老黃時代先守淨值：AI 不是沒了，而是 FOMO 退潮、訂單延後</p></a>
-<p>本講義為產業學習整理，不構成任何投資建議。</p><script>(function(){var b=document.getElementById('theme-toggle');function label(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀️ 淺色':'🌙 深色';b.setAttribute('aria-pressed',d?'true':'false');}label();b.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark';var n=d?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('gooaye-theme',n);}catch(e){}label();});})();</script></body></html>
+<p>本講義為產業學習整理，不構成任何投資建議。</p><script>(function(){var b=document.getElementById('theme-toggle');function label(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀️ 淺色':'🌙 深色';b.setAttribute('aria-pressed',d?'true':'false');}label();b.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark';var n=d?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('gooaye-theme',n);}catch(e){}label();});})();</script><script>(function(){var levels=['small','medium','large','xlarge'],labels=['小','中','大','特大'];var cur=document.documentElement.getAttribute('data-font');var i=levels.indexOf(cur);if(i<0)i=1;var minus=document.getElementById('font-minus'),plus=document.getElementById('font-plus'),label=document.getElementById('font-label');function apply(){document.documentElement.setAttribute('data-font',levels[i]);label.textContent=labels[i];minus.disabled=i===0;plus.disabled=i===levels.length-1;try{localStorage.setItem('random-notes-font',levels[i]);}catch(e){}}minus.addEventListener('click',function(){if(i>0){i--;apply();}});plus.addEventListener('click',function(){if(i<levels.length-1){i++;apply();}});apply();})();</script></body></html>

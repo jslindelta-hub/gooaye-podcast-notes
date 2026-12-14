@@ -57,7 +57,44 @@ html[data-theme="dark"] #theme-toggle{background:#1b3350;color:#dceeff;border-co
  html[data-theme="dark"] td,html[data-theme="dark"] tr{background:#fff!important;color:#1a2a3a!important}
  html[data-theme="dark"] a{color:#14508c!important}
 }
-</style><script>(function(){try{var t=localStorage.getItem('gooaye-theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script></head><body><button id="theme-toggle" type="button" aria-label="切換深色或淺色主題">🌙 深色</button>
+</style><script>(function(){try{var t=localStorage.getItem('gooaye-theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
+<style id="font-size-style">
+:root{--font-scale:1}
+html[data-font="small"]{--font-scale:.9}
+html[data-font="medium"]{--font-scale:1}
+html[data-font="large"]{--font-scale:1.15}
+html[data-font="xlarge"]{--font-scale:1.3}
+body{font-size:calc(16px*var(--font-scale))}
+@media(min-width:721px){body{font-size:calc(17px*var(--font-scale))}}
+h1{font-size:calc(28px*var(--font-scale));padding-right:0}
+h2{font-size:calc(24px*var(--font-scale))}
+h3{font-size:calc(19px*var(--font-scale))}
+h4{font-size:calc(16px*var(--font-scale))}
+table{font-size:calc(15px*var(--font-scale))}
+.card a,.card-title{font-size:calc(20px*var(--font-scale))}
+.meta,.time{font-size:calc(14px*var(--font-scale))}
+#toolbar{position:fixed;top:14px;right:14px;z-index:999;display:flex;align-items:center;gap:8px;flex-wrap:nowrap}
+#theme-toggle{position:static}
+#font-control{display:flex;align-items:center;gap:2px;padding:4px 6px;border-radius:999px;border:1px solid #b9cfe6;background:#eef4fb;color:#0b2e59;box-shadow:0 2px 8px rgba(11,46,89,.15)}
+#font-control button{border:0;background:transparent;color:inherit;font-size:14px;font-weight:700;cursor:pointer;padding:4px 7px;border-radius:999px}
+#font-control button:disabled{opacity:.35;cursor:default}
+#font-label{font-size:13px;font-weight:600;min-width:2em;text-align:center}
+html[data-theme="dark"] #font-control{background:#1b3350;color:#dceeff;border-color:#35597f}
+@media(max-width:720px){
+ body{font-size:calc(16px*var(--font-scale));padding-top:64px}
+ h1{font-size:calc(23px*var(--font-scale))}h2{font-size:calc(20px*var(--font-scale))}h3{font-size:calc(17px*var(--font-scale))}
+ table{font-size:calc(14px*var(--font-scale))}
+ td::before{font-size:calc(13px*var(--font-scale))}
+ .card a,.card-title{font-size:calc(18px*var(--font-scale))}
+ #toolbar{top:10px;right:10px;gap:6px}
+ #font-control{padding:3px 4px}#font-control button{padding:3px 5px;font-size:13px}#font-label{font-size:12px;min-width:1.8em}
+ #theme-toggle{padding:7px 10px;font-size:13px}
+}
+@media(max-width:420px){h1{font-size:calc(21px*var(--font-scale))}h2{font-size:calc(19px*var(--font-scale))}}
+@media print{#toolbar{display:none!important}}
+</style>
+<script>(function(){try{var f=localStorage.getItem('random-notes-font');if(['small','medium','large','xlarge'].indexOf(f)<0)f='medium';document.documentElement.setAttribute('data-font',f);}catch(e){document.documentElement.setAttribute('data-font','medium');}})();</script>
+</head><body><div id="toolbar"><div id="font-control" aria-label="字體大小"><button id="font-minus" type="button" aria-label="縮小字體">A-</button><span id="font-label">中</span><button id="font-plus" type="button" aria-label="放大字體">A+</button></div><button id="theme-toggle" type="button" aria-label="切換深色或淺色主題">🌙 深色</button></div>
 <p><a href="index.html">← 回首頁</a></p><h1>EP722 | 🦦</h1>
 <p><strong>季線下不做空：記憶體漲滿、Neo Cloud 融資斷鏈與零組件砍單，考驗 AI 信仰的部位管理</strong></p>
 <p class="meta">Gooaye 股癌・2026-12-12・<a href="https://player.soundon.fm/p/954689a5-3096-43a4-a80b-7810b219cef3/episodes/8787d9d0-f781-4f17-8260-a4db2c62a89f">原始節目</a></p>
@@ -236,4 +273,4 @@ html[data-theme="dark"] #theme-toggle{background:#1b3350;color:#dceeff;border-co
 <h2>資料來源與聲明</h2>
 <ul><li><a href="https://player.soundon.fm/p/954689a5-3096-43a4-a80b-7810b219cef3/episodes/8787d9d0-f781-4f17-8260-a4db2c62a89f">SoundOn：Gooaye 股癌 EP722 集數頁面（2026-12-12）</a></li><li><a href="https://digitalgarden-five-azure.vercel.app/gooaye-transcripts/ep722/">Digital Garden：EP722 逐字稿（2026-12-12）（二手）</a></li><li><a href="https://yasac.substack.com/p/ep722">呀沙係・引力：股癌自動筆記 EP722（2026-12-12）（二手）</a></li><li><a href="https://vocus.cc/article/6b1d2d01fd897800015e6c55">癌粉（方格子）：EP722 重點整理（2026-12-12）（二手）</a></li><li><a href="https://tinboker.com/episode/Gooaye_f731057577b9b56a">TinBoker：EP722 章節時間與重點整理（2026-12-12）（二手）</a></li><li><a href="https://pod-summarist.pages.dev/episodes/gooaye股癌/ep722">Pod Summarist：EP722 重點摘要（2026-12-12）（二手）</a></li><li><a href="https://www.channelnewsasia.com/business/dell-shares-slide-nscale-financing-woes-put-ai-data-center-project-hold-6711061">Channel News Asia（Reuters）：Dell shares slide as Nscale financing woes put AI data center project on hold（2026-12-11）</a></li><li><a href="https://www.businesstimes.com.sg/companies-markets/fed-restarts-reserve-management-buying-eye-year-end">Business Times：Fed restarts reserve management buying（2026-12-11）</a></li><li><a href="https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china?module=top_story&amp;pgtype=homepage">SCMP：Nvidia to lease, not sell, Vera Rubin AI systems（2026-12-11）</a></li><li><a href="https://finviz.com/news/431954/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend">Broadcom 公司新聞稿（Finviz 轉載）：Q4 FY2026 財報（2026-12-09）</a></li><li><a href="https://getrealpha.com/en/blog/gooaye-2026-12-09-ep721/">Realpha：Notes on Gooaye EP721（2026-12-09）（二手）</a></li></ul>
 <h3>待查事項</h3><ul><li>記憶體占 AI 採購三成多、毛利八九十趴為節目轉述市場說法，未找到公司公告逐項核實（待查）。</li><li>CSP 砍零組件、機櫃不變為主持人市場情報，未有 CSP 官方公告證實（待查）。</li><li>輝達租賃資產最終掛帳主體與租賃定價、年限未公布，節目說法為了解後推測（待查）。</li><li>民主黨資料中心改革內容與 AI 占 GDP 成長比例未逐項查證官方文本（待查）。</li><li>逐字稿為公開非官方 AI 逐字稿，未逐句聽校，專有名詞與數字引用前宜回查音檔（待查）。</li></ul>
-<p>本講義為產業學習整理，內容包含節目觀點、公開資料與整理者推估，不構成任何投資建議；公司地圖與追蹤清單不是買賣名單。</p>{THEME_SCRIPT}</body></html>
+<p>本講義為產業學習整理，內容包含節目觀點、公開資料與整理者推估，不構成任何投資建議；公司地圖與追蹤清單不是買賣名單。</p><script>(function(){var b=document.getElementById('theme-toggle');function label(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀️ 淺色':'🌙 深色';b.setAttribute('aria-pressed',d?'true':'false');}label();b.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark';var n=d?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('gooaye-theme',n);}catch(e){}label();});})();</script><script>(function(){var levels=['small','medium','large','xlarge'],labels=['小','中','大','特大'];var cur=document.documentElement.getAttribute('data-font');var i=levels.indexOf(cur);if(i<0)i=1;var minus=document.getElementById('font-minus'),plus=document.getElementById('font-plus'),label=document.getElementById('font-label');function apply(){document.documentElement.setAttribute('data-font',levels[i]);label.textContent=labels[i];minus.disabled=i===0;plus.disabled=i===levels.length-1;try{localStorage.setItem('random-notes-font',levels[i]);}catch(e){}}minus.addEventListener('click',function(){if(i>0){i--;apply();}});plus.addEventListener('click',function(){if(i<levels.length-1){i++;apply();}});apply();})();</script></body></html>
