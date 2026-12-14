@@ -57,13 +57,24 @@ html[data-theme="dark"] #theme-toggle{background:#1b3350;color:#dceeff;border-co
  html[data-theme="dark"] td,html[data-theme="dark"] tr{background:#fff!important;color:#1a2a3a!important}
  html[data-theme="dark"] a{color:#14508c!important}
 }
+
+/* Whole-card clickable */
+a.card{display:block;text-decoration:none;color:inherit;cursor:pointer;transition:border-color .15s,box-shadow .15s,transform .15s}
+a.card:hover{border-color:#14508c;box-shadow:0 4px 16px rgba(11,46,89,.14)}
+a.card:focus-visible{outline:3px solid #14508c;outline-offset:3px}
+a.card:active{transform:translateY(1px)}
+.card-title{display:block;font-size:20px;font-weight:700;color:#14508c;text-decoration:none}
+html[data-theme="dark"] a.card:hover{border-color:#4a90d9;box-shadow:0 4px 16px rgba(0,0,0,.35)}
+html[data-theme="dark"] a.card:focus-visible{outline-color:#8fc1f5}
+html[data-theme="dark"] .card-title{color:#8fc1f5}
+@media (max-width:720px){.card-title{font-size:18px}}
 </style><script>(function(){try{var t=localStorage.getItem('gooaye-theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script></head><body><button id="theme-toggle" type="button" aria-label="切換深色或淺色主題">🌙 深色</button><h1>Random 重點筆記</h1><p class="meta">重點筆記與講義整理（目前共 8 集）</p>
-<div class="card"><a href="ep722.html">EP722 | 🦦</a><p class="meta">2026-12-12</p><p>季線下不做空：記憶體漲滿、Neo Cloud 融資斷鏈與零組件砍單，考驗 AI 信仰的部位管理</p></div>
-<div class="card"><a href="ep721.html">EP721 | 🌵</a><p class="meta">2026-12-09</p><p>AI 還債期先活下來：供應鏈調查若卡住台灣，誰墊最多現金誰最痛</p></div>
-<div class="card"><a href="ep720.html">EP720 | 🌰</a><p class="meta">2026-12-05</p><p>市場主軸換人：資金轉向衛星與軟體「渣男股」，先拉高現金、守住紀律再參與</p></div>
-<div class="card"><a href="ep719.html">EP719 | garmin run 21k 02:08:28</a><p class="meta">2026-12-02</p><p>跑完半馬後重讀巴菲特：厭倦停損，趁人道走廊把現金拉回 15–20%</p></div>
-<div class="card"><a href="ep718.html">EP718 | 🦝</a><p class="meta">2026-11-28</p><p>反彈先當人道走廊：中國 AI 訂單鬆動與 CDS 灰犀牛下，先留現金活下去</p></div>
-<div class="card"><a href="ep717.html">EP717 | 🦪</a><p class="meta">2026-11-25</p><p>漲價故事先熄火：黃仁勳復職穩住路線，push out 卻讓長料議價權翻面，先縮圈活下來</p></div>
-<div class="card"><a href="ep716.html">EP716 | 🍒</a><p class="meta">2026-11-21</p><p>流動性先死、基本面後談：股災裡活下來靠現金與低槓桿</p></div>
-<div class="card"><a href="ep715.html">EP715 | 🥐</a><p class="meta">2026-11-18</p><p>後老黃時代先守淨值：AI 不是沒了，而是 FOMO 退潮、訂單延後</p></div>
+<a class="card" href="ep722.html" aria-label="閱讀 EP722 | 🦦"><span class="card-title">EP722 | 🦦</span><p class="meta">2026-12-12</p><p>季線下不做空：記憶體漲滿、Neo Cloud 融資斷鏈與零組件砍單，考驗 AI 信仰的部位管理</p></a>
+<a class="card" href="ep721.html" aria-label="閱讀 EP721 | 🌵"><span class="card-title">EP721 | 🌵</span><p class="meta">2026-12-09</p><p>AI 還債期先活下來：供應鏈調查若卡住台灣，誰墊最多現金誰最痛</p></a>
+<a class="card" href="ep720.html" aria-label="閱讀 EP720 | 🌰"><span class="card-title">EP720 | 🌰</span><p class="meta">2026-12-05</p><p>市場主軸換人：資金轉向衛星與軟體「渣男股」，先拉高現金、守住紀律再參與</p></a>
+<a class="card" href="ep719.html" aria-label="閱讀 EP719 | garmin run 21k 02:08:28"><span class="card-title">EP719 | garmin run 21k 02:08:28</span><p class="meta">2026-12-02</p><p>跑完半馬後重讀巴菲特：厭倦停損，趁人道走廊把現金拉回 15–20%</p></a>
+<a class="card" href="ep718.html" aria-label="閱讀 EP718 | 🦝"><span class="card-title">EP718 | 🦝</span><p class="meta">2026-11-28</p><p>反彈先當人道走廊：中國 AI 訂單鬆動與 CDS 灰犀牛下，先留現金活下去</p></a>
+<a class="card" href="ep717.html" aria-label="閱讀 EP717 | 🦪"><span class="card-title">EP717 | 🦪</span><p class="meta">2026-11-25</p><p>漲價故事先熄火：黃仁勳復職穩住路線，push out 卻讓長料議價權翻面，先縮圈活下來</p></a>
+<a class="card" href="ep716.html" aria-label="閱讀 EP716 | 🍒"><span class="card-title">EP716 | 🍒</span><p class="meta">2026-11-21</p><p>流動性先死、基本面後談：股災裡活下來靠現金與低槓桿</p></a>
+<a class="card" href="ep715.html" aria-label="閱讀 EP715 | 🥐"><span class="card-title">EP715 | 🥐</span><p class="meta">2026-11-18</p><p>後老黃時代先守淨值：AI 不是沒了，而是 FOMO 退潮、訂單延後</p></a>
 <p>本講義為產業學習整理，不構成任何投資建議。</p><script>(function(){var b=document.getElementById('theme-toggle');function label(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀️ 淺色':'🌙 深色';b.setAttribute('aria-pressed',d?'true':'false');}label();b.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark';var n=d?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('gooaye-theme',n);}catch(e){}label();});})();</script></body></html>
