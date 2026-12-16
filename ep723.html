@@ -1,0 +1,259 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EP723 | 🦴（初版）｜Gooaye 股癌重點講義</title><style>body{font-family:-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif;max-width:860px;margin:0 auto;padding:24px 18px 60px;color:#1a2a3a;line-height:1.75;background:#fff}h1{color:#0b2e59;font-size:28px;line-height:1.35}h2{color:#0b2e59;border-bottom:3px solid #0b2e59;padding-bottom:6px;margin-top:42px}h3{color:#14508c;margin-top:28px}h4{color:#14508c}.meta{color:#667}.box{background:#eef4fb;border-left:4px solid #14508c;padding:12px 16px;margin:12px 0;border-radius:6px}.warn{background:#fff4e5;border-left:4px solid #d98a00;padding:12px 16px;margin:12px 0}table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}th{background:#e8f0f9;color:#0b2e59;text-align:left}th,td{border:1px solid #d5e0ec;padding:8px 10px;vertical-align:top}tr:nth-child(even) td{background:#f7fafd}a{color:#14508c}.time{color:#667;font-size:14px}ul{padding-left:22px}li{margin:6px 0}.card{border:1px solid #d5e0ec;border-radius:10px;padding:16px;margin:14px 0}.card a{font-size:20px;font-weight:700;text-decoration:none}
+/* RWD responsive layout */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{width:100%;overflow-wrap:break-word}
+img,video,iframe{max-width:100%;height:auto}
+pre{overflow-x:auto;max-width:100%}
+@media (min-width:721px){body{font-size:17px}}
+@media (max-width:720px){
+ body{padding:18px 14px 48px;font-size:16px;line-height:1.7}
+ h1{font-size:23px}h2{font-size:20px;margin-top:32px}h3{font-size:17px;margin-top:22px}
+ .box,.warn,.card{padding:12px}
+ table,tbody,tr,td{display:block;width:100%}
+ table{border:0;font-size:14px}
+ tr{border:1px solid #d5e0ec;border-radius:10px;padding:6px 10px;margin:0 0 12px;background:#fff}
+ tr:first-child{display:none}
+ td{border:0;border-bottom:1px solid #e6eef7;padding:7px 2px;min-width:0}
+ td:last-child{border-bottom:0}
+ td::before{content:attr(data-label);display:block;font-weight:700;color:#0b2e59;font-size:13px;margin-bottom:2px}
+ .card a{font-size:18px}
+}
+@media (max-width:420px){
+ body{padding:14px 12px 40px}
+ h1{font-size:21px}h2{font-size:19px}
+ ul,ol{padding-left:20px}
+}
+/* Dark / light theme */
+:root{color-scheme:light}
+html[data-theme="dark"]{color-scheme:dark}
+#theme-toggle{position:fixed;top:14px;right:14px;z-index:999;padding:8px 14px;border-radius:999px;border:1px solid #b9cfe6;background:#eef4fb;color:#0b2e59;font-size:14px;font-weight:600;cursor:pointer;box-shadow:0 2px 8px rgba(11,46,89,.15)}
+html[data-theme="dark"] body{background:#0f1722;color:#dce6f2}
+html[data-theme="dark"] h1,html[data-theme="dark"] h2{color:#9fc6f2}
+html[data-theme="dark"] h2{border-bottom-color:#2f6fb3}
+html[data-theme="dark"] h3,html[data-theme="dark"] h4{color:#7fb0e6}
+html[data-theme="dark"] .meta,html[data-theme="dark"] .time{color:#93a7bd}
+html[data-theme="dark"] .box{background:#16283d;border-left-color:#4a90d9;color:#dce6f2}
+html[data-theme="dark"] .warn{background:#33270f;border-left-color:#d98a00;color:#f0e2c4}
+html[data-theme="dark"] th{background:#1b3350;color:#cfe4fb}
+html[data-theme="dark"] th,html[data-theme="dark"] td{border-color:#2c425c}
+html[data-theme="dark"] tr:nth-child(even) td{background:#142236}
+html[data-theme="dark"] a{color:#8fc1f5}
+html[data-theme="dark"] .card{border-color:#2c425c;background:#121f30}
+html[data-theme="dark"] #theme-toggle{background:#1b3350;color:#dceeff;border-color:#35597f}
+@media (max-width:720px){
+ #theme-toggle{top:10px;right:10px;padding:7px 12px;font-size:13px}
+ html[data-theme="dark"] tr{background:#121f30;border-color:#2c425c}
+ html[data-theme="dark"] td{border-bottom-color:#2c425c;background:transparent}
+ html[data-theme="dark"] td::before{color:#9fc6f2}
+}
+@media print{
+ #theme-toggle{display:none!important}
+ html[data-theme="dark"] body{background:#fff!important;color:#1a2a3a!important}
+ html[data-theme="dark"] h1,html[data-theme="dark"] h2{color:#0b2e59!important}
+ html[data-theme="dark"] h3,html[data-theme="dark"] h4{color:#14508c!important}
+ html[data-theme="dark"] .box{background:#eef4fb!important;color:#1a2a3a!important}
+ html[data-theme="dark"] th{background:#e8f0f9!important;color:#0b2e59!important}
+ html[data-theme="dark"] td,html[data-theme="dark"] tr{background:#fff!important;color:#1a2a3a!important}
+ html[data-theme="dark"] a{color:#14508c!important}
+}
+</style><script>(function(){try{var t=localStorage.getItem('gooaye-theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
+<style id="font-size-style">
+:root{--font-scale:1}
+html[data-font="small"]{--font-scale:.9}
+html[data-font="medium"]{--font-scale:1}
+html[data-font="large"]{--font-scale:1.15}
+html[data-font="xlarge"]{--font-scale:1.3}
+body{font-size:calc(16px*var(--font-scale))}
+@media(min-width:721px){body{font-size:calc(17px*var(--font-scale))}}
+h1{font-size:calc(28px*var(--font-scale));padding-right:0}
+h2{font-size:calc(24px*var(--font-scale))}
+h3{font-size:calc(19px*var(--font-scale))}
+h4{font-size:calc(16px*var(--font-scale))}
+table{font-size:calc(15px*var(--font-scale))}
+.card a,.card-title{font-size:calc(20px*var(--font-scale))}
+.meta,.time{font-size:calc(14px*var(--font-scale))}
+#toolbar{position:fixed;top:14px;right:14px;z-index:999;display:flex;align-items:center;gap:8px;flex-wrap:nowrap}
+#theme-toggle{position:static}
+#font-control{display:flex;align-items:center;gap:2px;padding:4px 6px;border-radius:999px;border:1px solid #b9cfe6;background:#eef4fb;color:#0b2e59;box-shadow:0 2px 8px rgba(11,46,89,.15)}
+#font-control button{border:0;background:transparent;color:inherit;font-size:14px;font-weight:700;cursor:pointer;padding:4px 7px;border-radius:999px}
+#font-control button:disabled{opacity:.35;cursor:default}
+#font-label{font-size:13px;font-weight:600;min-width:2em;text-align:center}
+html[data-theme="dark"] #font-control{background:#1b3350;color:#dceeff;border-color:#35597f}
+@media(max-width:720px){
+ body{font-size:calc(16px*var(--font-scale));padding-top:64px}
+ h1{font-size:calc(23px*var(--font-scale))}h2{font-size:calc(20px*var(--font-scale))}h3{font-size:calc(17px*var(--font-scale))}
+ table{font-size:calc(14px*var(--font-scale))}
+ td::before{font-size:calc(13px*var(--font-scale))}
+ .card a,.card-title{font-size:calc(18px*var(--font-scale))}
+ #toolbar{top:10px;right:10px;gap:6px}
+ #font-control{padding:3px 4px}#font-control button{padding:3px 5px;font-size:13px}#font-label{font-size:12px;min-width:1.8em}
+ #theme-toggle{padding:7px 10px;font-size:13px}
+}
+@media(max-width:420px){h1{font-size:calc(21px*var(--font-scale))}h2{font-size:calc(19px*var(--font-scale))}}
+@media print{#toolbar{display:none!important}}
+</style>
+<script>(function(){try{var f=localStorage.getItem('random-notes-font');if(['small','medium','large','xlarge'].indexOf(f)<0)f='medium';document.documentElement.setAttribute('data-font',f);}catch(e){document.documentElement.setAttribute('data-font','medium');}})();</script>
+</head><body><div id="toolbar"><div id="font-control" aria-label="字體大小"><button id="font-minus" type="button" aria-label="縮小字體">A-</button><span id="font-label">中</span><button id="font-plus" type="button" aria-label="放大字體">A+</button></div><button id="theme-toggle" type="button" aria-label="切換深色或淺色主題">🌙 深色</button></div>
+<p><a href="index.html">← 回首頁</a></p><h1>EP723 | 🦴（初版）</h1>
+<p><strong>巴菲特遺囑看財富的選擇自由，台股破底無量、AI 從做鏟子轉向用鏟子</strong></p>
+<p class="meta">Gooaye 股癌・2026-12-16・<a href="https://player.soundon.fm/p/954689a5-3096-43a4-a80b-7810b219cef3/episodes/513483f6-153d-487f-9f82-44dd31bfe0e0">原始節目</a></p>
+<div class="box"><strong>一句話結論：</strong>本集先從巴菲特遺囑談起：約一千六百億美元資產逾九成九捐作慈善，留給家人的金額遠低於外界想像，孟恭藉此談有錢的意義是選擇的自由與彈性，也談給孩子留挑戰而非買齊一切。市場面他態度謹慎，台股破底卻無量、中小股流動性乾涸，籌碼乾淨不代表立刻反彈。產業面他提出 AI 正從做鏟子轉向用鏟子，尖端模型與便宜開放模型分工，台股硬體估值封頂、資金往美國流，同時提醒 neocloud 與大型模型公司的債務骨牌風險。</div>
+<h2>本集導讀</h2>
+<p>開場贊助之後，孟恭談巴菲特的遺囑安排：約一千六百億美元資產中逾百分之九十九捐作慈善，妻子得到一億美元信託、子女各兩千萬美元、孫子女各五十萬美元，金額遠低於多數人對超級富豪分產的想像。他替捐錢節稅的批評辯護，認為慈善捐贈本就合法且實際幫助社會，不該只用避稅二字否定。他也說自己三十幾歲才真正懂巴菲特，不認同蒙格式的極端節儉、自己重押科技股，都不影響他對巴菲特的評價。核心一句是：有錢的價值不在數字本身，而在選擇的自由與彈性。 <span class="time">（0–6 分）</span></p>
+<p>延續財富觀，孟恭談給孩子多少才合適：他主張不全給，若把遊戲、黑卡等一切都買齊，反而剝奪孩子自己爭取的成就感，尤其男生更需要留一點挑戰與自己打下來的感覺。接著他批評少年股神的敘事，指出這在行內其實帶貶意，靠槓桿暴富的人只追逐獲利級距的跳升，卻沒想過怎麼上去就可能怎麼下來。最後提醒少跟別人比較，羨慕的對象未必真的活得下來，重點是找到適合自己的招數並長期活著。 <span class="time">（6–12 分）</span></p>
+<p>進入盤勢，孟恭指出台股破底卻沒有量，過去狂潮時進場的量能一時收不回來，新韭菜需要時間消化套牢與離場，止跌未必需要爆量。他特別警告市值百億以下的小型股：這類股票流動性薄，投資人自己往往就是最大主力，一旦接刀套牢，出場時根本沒有承接盤。因此他給自己的紀律是設上限、套牢後停止加碼，而不是越跌越攤平。這一段的態度明顯謹慎，先想怎麼活下來，再想反彈賺多少。 <span class="time">（12–17 分）</span></p>
+<p>他進一步形容中小型股的困境：賣壓其實已經不大，但造市與買盤同時退場，流動性乾涸到幾張賣單就能把股價砸下去，沒人接才是問題。投信被規範綁手綁腳、外資參與又薄，加上禁空令讓價格發現更不順暢。他類比二零一八到二零一九年聯準會轉鴿的過程，認為現階段操作應以指數為主，電信、資安這類避風港族群可以躲藏，等市場回穩再把資金提款出來運用。 <span class="time">（17–20 分）</span></p>
+<p>產業主軸是 AI 從做鏟子轉向用鏟子：過去錢賺在賣硬體與算力，現在價值往使用模型、創造應用的公司移動。他提到 Anthropic 一度跌破發行價後又走出來，亞馬遜推出開放模型，用量正往開放模型移動；尖端 frontier 模型負責最難的任務，日常工作則用便宜的開放模型完成。對台股他直言用鏟子的公司極少，多數仍停在硬體供應鏈，估值因此封頂，資金自然往美國市場流動。 <span class="time">（20–26 分）</span></p>
+<p>風險面他談 CDS 市場開始押注 neocloud 與軟銀、Oracle 等公司的債務，反映市場對 AI 基礎建設舉債擴張的疑慮。他認為雲端大廠的訂單雖有調整，記憶體投片卻仍增加、合約價維持高檔，所以下檔空間其實不大，真正需要的是催化劑與把現金扣好等待。他引述 Eisman 的比喻：OpenAI 與 Anthropic 就像兩根牙籤撐起整座骨牌，任一家縮手，連鎖反應就可能倒下（轉述）。 <span class="time">（26–31 分）</span></p>
+<p>問答前段話題多元：有人問穿西裝像暴徒的職場形象，他輕鬆帶過；談流浪狗送機構與課金消費的取捨；回到市場，他說籌碼乾淨的股票本應反彈，但沒有買盤就漲不動。他也替 0050 辯護，認為它不是軟蛋，而是保守底倉搭配激進部位的工具。談 AI 監管時，他批評部分業者一邊製造恐懼、一邊推動監管，藉合規成本築起護城牆，自己又持有 Anthropic 股權，這種姿態在他眼中近乎偽君子。 <span class="time">（31–44 分）</span></p>
+<p>問答後段談操作細節：轉倉正二要看槓桿倍數、價差與利率成本，不能只看方向；也聊飛機機型認證、石墨片研發等產業題目。資金水位上他說現金最多八成，保留子彈但不空手，重點是等正向回饋出現再加碼。最後談摺疊機的使用習慣，認為產品好不好用最終回到日常習慣是否被改變。整集收在務實的節奏：不追高、不空手、留彈性，等市場給出確認訊號。 <span class="time">（44–53 分）</span></p>
+<h2>大盤觀點</h2>
+<p><strong>立場：</strong>謹慎</p>
+<p>孟恭對台股態度謹慎：指數破底卻無量，狂潮量能收不回、韭菜需要時間消化，止跌不必然爆量；中小型股賣壓不大但買盤乾涸、幾張就砸盤，投信受限、外資薄、禁空令扭曲價格發現。操作上他主張以指數為主，電信與資安當避風港躲藏，回穩再提款；百億以下小型股自己就是最大主力，套牢要設上限停加碼。現金最多八成、保留彈性，等正向回饋與催化劑出現再行動，而不是預測底部硬接刀。</p>
+<h2>重點整理</h2>
+<div class="box"><strong>巴菲特遺囑：逾九成九捐慈善</strong><br>約一千六百億美元資產逾百分之九十九捐作慈善，妻子一億美元信託、子女各兩千萬、孫子女各五十萬美元，留給家人的比例極低，孟恭藉此談選擇自由。</div>
+<div class="box"><strong>給孩子留挑戰，不買齊一切</strong><br>把遊戲與黑卡都買齊會剝奪成就感，尤其男生需要自己打下來的感覺；財富傳承的重點是留動機，不是留滿額。</div>
+<div class="box"><strong>台股破底無量，中小流動性乾涸</strong><br>賣壓不大但買盤退場，幾張賣單就砸盤；百億以下小型股自己是最大主力，套牢應設上限、停止加碼。</div>
+<div class="box"><strong>AI 從做鏟子轉向用鏟子</strong><br>尖端模型做難題、便宜開放模型做日常，台股用鏟子公司極少、硬體估值封頂，資金往美國流。</div>
+<div class="box"><strong>債務骨牌：兩根牙籤</strong><br>CDS 押注 neocloud 與軟銀、Oracle 債務；Eisman 比喻 OpenAI 與 Anthropic 是撐起骨牌的兩根牙籤，任一縮手就連鎖倒下（轉述）。</div>
+<h2>主題一：巴菲特遺囑——財富的意義是選擇自由</h2>
+<h3>關鍵詞導讀</h3><table><tr><th>關鍵詞</th><th>分類</th><th>一句話</th></tr><tr><td data-label="關鍵詞">選擇自由</td><td data-label="分類">財富觀</td><td data-label="一句話">有錢的價值不在數字，而在能選擇做什麼、不做什麼的彈性。</td></tr><tr><td data-label="關鍵詞">慈善捐贈與節稅</td><td data-label="分類">財務口徑</td><td data-label="一句話">捐贈依法可抵稅，但捐贈本身仍把資源移交公益，不等於假捐贈。</td></tr><tr><td data-label="關鍵詞">成就感剝奪</td><td data-label="分類">傳承觀</td><td data-label="一句話">替孩子買齊一切，會拿走他自己爭取與打下來的滿足感。</td></tr><tr><td data-label="關鍵詞">少年股神</td><td data-label="分類">市場文化</td><td data-label="一句話">行內對靠槓桿快速暴富者的貶稱，暗示來得快去得也快。</td></tr><tr><td data-label="關鍵詞">獲利級距</td><td data-label="分類">操作心理</td><td data-label="一句話">只追資產跳升一個量級，卻忽略同樣幅度下跌的可能。</td></tr></table>
+<h3>遺囑分配的層次</h3><ul>
+<li style="margin-left:0px">約一千六百億美元總資產</li>
+<li style="margin-left:24px">逾百分之九十九捐作慈善</li>
+<li style="margin-left:24px">妻子一億美元信託</li>
+<li style="margin-left:24px">子女各兩千萬美元、孫子女各五十萬美元</li>
+</ul>
+<h3>名詞卡：選擇自由</h3>
+<p><strong>生活比喻：</strong>像手上有足夠的備用鑰匙，不必被單一一扇門卡住，人生路線可以自己改。</p>
+<p><strong>在產業鏈的位置：</strong>位於財富觀的最上層，是孟恭評價巴菲特與自己用錢方式的共同標準。</p>
+<p><strong>容易搞混：</strong>容易與奢侈消費混淆；選擇自由講的是不被迫，而非買得起多少東西。</p>
+<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>孟恭約三分鐘處談有錢是選擇的自由與彈性，這是本集財富觀的原句核心。</li><li>以後評估一份工作或一筆投資，可先問它增加還是減少自己的選擇權。</li><li>遺囑留給家人比例極低，正因為自由靠自己建立而非繼承金額。</li></ul>
+<h3>名詞卡：少年股神</h3>
+<p><strong>生活比喻：</strong>像只看衝浪者站上浪頭的照片，沒看到下一秒被浪捲走的畫面。</p>
+<p><strong>在產業鏈的位置：</strong>位於市場文化的警示位置，對照巴菲特的長期累積與槓桿暴富的短命。</p>
+<p><strong>容易搞混：</strong>容易誤以為是讚美；孟恭明說這在行內帶貶意，重點在存活率。</p>
+<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>約十分鐘處他說槓桿暴富只追獲利級距，怎麼上去就可能怎麼下來。</li><li>看到暴富故事先問槓桿倍數與回撤，而非只看報酬率。</li><li>少比較羨慕者，因為被羨慕的人未必活得下來。</li></ul>
+<h3>放回原句</h3>
+<div class="box">「有錢是選擇的自由與彈性。」 <span class="time">（約 3 分）</span><br>財富的價值在能選擇與轉彎，不在帳面數字或消費排場。
+<br>同一觀念也用在給孩子留挑戰：自由要自己建立。
+</div>
+<div class="box">「怎麼上去，就可能怎麼下來。」 <span class="time">（約 10 分）</span><br>靠槓桿跳升的資產，同樣會因槓桿快速蒸發。
+<br>與少年股神的貶意呼應，強調存活優先於級距。
+</div>
+<h3>拼故事</h3>
+<ol><li>巴菲特遺囑把逾九成九資產捐作慈善，家人只拿到相對極小的金額。</li><li>孟恭替捐贈節稅辯護，並說自己三十幾歲才懂巴菲特、不認同極端節儉也不影響評價。</li><li>他把財富定義為選擇的自由與彈性，而非消費能力。</li><li>因此給孩子不全給、留挑戰，買齊一切反而剝奪成就感。</li><li>對照少年股神的槓桿暴富，結論是找到適合自己的招數並活下來。</li></ol>
+<p><strong>孟恭的態度：</strong>孟恭對巴菲特是理解後的敬重，不盲從節儉、也不因自己重押科技股而貶低對方；對槓桿暴富敘事則明顯不以為然，認為存活與選擇權比一時的級距跳升重要得多。</p>
+<p><strong>為什麼這段重要：</strong>這段把投資與人生選擇連起來：常見誤解是把有錢等同花錢、把暴富等同成功；孟恭提醒兩者都可能拿走自由，真正的資產是能長期選擇與轉彎的彈性。</p>
+<h2>主題二：台股破底無量——沒賣壓，更沒買盤</h2>
+<h3>關鍵詞導讀</h3><table><tr><th>關鍵詞</th><th>分類</th><th>一句話</th></tr><tr><td data-label="關鍵詞">破底無量</td><td data-label="分類">市場指標</td><td data-label="一句話">股價跌破前低卻沒有成交量，代表承接意願薄弱而非賣壓宣洩。</td></tr><tr><td data-label="關鍵詞">流動性乾涸</td><td data-label="分類">市場結構</td><td data-label="一句話">買賣雙方都退場，幾張賣單就能大幅移動價格。</td></tr><tr><td data-label="關鍵詞">最大主力是自己</td><td data-label="分類">小型股風險</td><td data-label="一句話">百億以下小型股買盤薄，投資人套牢時自己就是市場，出不去。</td></tr><tr><td data-label="關鍵詞">禁空令</td><td data-label="分類">政策工具</td><td data-label="一句話">限制放空的措施，可能讓價格發現更不順暢、買盤更觀望。</td></tr><tr><td data-label="關鍵詞">避風港族群</td><td data-label="分類">操作策略</td><td data-label="一句話">電信、資安等防禦性股票，市況差時躲藏、回穩再提款運用。</td></tr></table>
+<h3>流動性乾涸的傳導</h3><ul>
+<li style="margin-left:0px">狂潮量能進場後套牢</li>
+<li style="margin-left:24px">指數破底、量能收不回</li>
+<li style="margin-left:48px">造市與買盤退場</li>
+<li style="margin-left:72px">中小股幾張賣單就砸盤</li>
+</ul>
+<h3>名詞卡：破底無量</h3>
+<p><strong>生活比喻：</strong>像退潮後沙灘沒人下水，不代表海變安全，只是大家都不敢進場。</p>
+<p><strong>在產業鏈的位置：</strong>位於盤勢判斷的核心，區分賣壓宣洩完與買盤缺席兩種完全不同的狀態。</p>
+<p><strong>容易搞混：</strong>容易誤以為無量下跌就是跌完了；孟恭說止跌未必爆量，但沒買盤也漲不動。</p>
+<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>約十三分鐘處他說狂潮的量能收不回來，韭菜需要時間消化。</li><li>觀察止跌要看買盤是否回來，而非只看跌幅變小。</li><li>籌碼乾淨只是條件之一，沒有承接盤仍無法反彈。</li></ul>
+<h3>名詞卡：最大主力是自己</h3>
+<p><strong>生活比喻：</strong>像在沒人逛的夜市擺攤，自己喊價自己買，想收攤也沒人接手。</p>
+<p><strong>在產業鏈的位置：</strong>位於小型股風險的最前線，決定部位上限與加碼紀律。</p>
+<p><strong>容易搞混：</strong>容易把便宜誤認為安全；流動性差的便宜，賣不掉就是紙上數字。</p>
+<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>孟恭的紀律是百億以下小型股套牢設上限、停止加碼。</li><li>進場前先估自己的部位占日成交量比例，出場需要幾天。</li><li>接刀前先想誰會在更高價接手，沒有答案就不接。</li></ul>
+<h3>放回原句</h3>
+<div class="box">「狂潮的量能收不回來，韭菜需要時間。」 <span class="time">（約 13 分）</span><br>高檔進場的資金套牢後不會立刻回來承接，市場需要時間消化。
+<br>與破底無量呼應，解釋為何跌深仍無反彈量。
+</div>
+<div class="box">「賣壓沒了，可是也沒有買盤。」 <span class="time">（約 15 分）</span><br>中小股的問題從有人賣，變成根本沒人買，流動性乾涸。
+<br>問答段再提籌碼乾淨應反彈，卻因無買盤漲不動。
+</div>
+<h3>拼故事</h3>
+<ol><li>狂潮時大量資金進場，指數與中小股被推高。</li><li>行情轉弱後指數破底，量能卻收不回來，套牢者需要時間離場。</li><li>造市與買盤退場，投信受限、外資薄、禁空令讓價格發現更卡。</li><li>中小股幾張賣單就砸盤，百億以下小型股投資人自己成了最大主力。</li><li>孟恭的操作是以指數為主、電信資安躲藏，現金最多八成等正向回饋。</li></ol>
+<p><strong>孟恭的態度：</strong>孟恭態度謹慎但不悲觀到空手：他承認下檔空間不大，卻強調沒有催化劑與買盤就不要硬接刀，先躲避風港、扣好現金，等市場自己給出確認。約十九分鐘處他談躲藏後回穩再提款，正是這種節奏。</p>
+<p><strong>為什麼這段重要：</strong>常見誤解是跌深加籌碼乾淨就等於會漲；這段提醒流動性才是中小股的生死線，沒有買盤的便宜只是帳面數字，紀律比預測底部重要。</p>
+<h2>主題三：做鏟子轉用鏟子——AI 價值移動與債務骨牌</h2>
+<h3>關鍵詞導讀</h3><table><tr><th>關鍵詞</th><th>分類</th><th>一句話</th></tr><tr><td data-label="關鍵詞">做鏟子</td><td data-label="分類">商業模式</td><td data-label="一句話">賣硬體與算力給淘金者，過去 AI 價值主要集中在這一端。</td></tr><tr><td data-label="關鍵詞">用鏟子</td><td data-label="分類">商業模式</td><td data-label="一句話">用模型創造應用與收入，價值正往這一端移動。</td></tr><tr><td data-label="關鍵詞">frontier 模型</td><td data-label="分類">產品／架構</td><td data-label="一句話">最尖端的大型模型，負責最難的任務，成本也最高。</td></tr><tr><td data-label="關鍵詞">開放模型</td><td data-label="分類">產品／架構</td><td data-label="一句話">便宜甚至免費的模型，承接日常用量，亞馬遜正積極推出。</td></tr><tr><td data-label="關鍵詞">neocloud</td><td data-label="分類">產業鏈</td><td data-label="一句話">舉債建 AI 資料中心的新型雲端業者，債務成 CDS 押注標的。</td></tr><tr><td data-label="關鍵詞">CDS</td><td data-label="分類">財務工具</td><td data-label="一句話">信用違約交換，買方押注企業債務出問題，價格反映市場疑慮。</td></tr></table>
+<h3>AI 價值移動鏈</h3><ul>
+<li style="margin-left:0px">做鏟子：硬體與算力供應</li>
+<li style="margin-left:24px">frontier 模型：尖端任務</li>
+<li style="margin-left:24px">開放模型：日常便宜用量</li>
+<li style="margin-left:48px">用鏟子：應用與服務收入</li>
+</ul>
+<h3>名詞卡：用鏟子</h3>
+<p><strong>生活比喻：</strong>淘金熱裡賣鏟子先賺錢，但最後真正挖到金子並賣金飾的人，利潤池更大也更持久。</p>
+<p><strong>在產業鏈的位置：</strong>位於 AI 產業鏈的下游應用端，是孟恭認為價值正在移動過去的位置。</p>
+<p><strong>容易搞混：</strong>容易與做鏟子的硬體股混為一談；台股多數公司仍在做鏟子端。</p>
+<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>約二十二分鐘處他提出從做鏟子轉向用鏟子，是本集產業主軸。</li><li>約二十四分鐘處他直言台股用鏟子的公司極少，硬體估值因此封頂。</li><li>以後看 AI 公司先分它賣工具還是用工具賺錢，估值邏輯不同。</li></ul>
+<h3>名詞卡：兩根牙籤</h3>
+<p><strong>生活比喻：</strong>像用兩根牙籤撐起整排骨牌，牙籤本身不大，倒下卻牽動全部。</p>
+<p><strong>在產業鏈的位置：</strong>位於 AI 債務鏈的源頭，OpenAI 與 Anthropic 的資本支出撐起下游訂單。</p>
+<p><strong>容易搞混：</strong>容易誤以為風險只在兩家公司本身；重點是連鎖的供應鏈與債務。</p>
+<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>約三十分鐘處引述 Eisman 的比喻，任一家縮手骨牌就可能倒（轉述）。</li><li>CDS 押注 neocloud 與軟銀、Oracle 債務，是市場先行的警訊。</li><li>追蹤大型模型公司的募資與資本支出承諾是否縮減。</li></ul>
+<h3>放回原句</h3>
+<div class="box">「從做鏟子，轉向用鏟子。」 <span class="time">（約 22 分）</span><br>AI 的利潤池從賣硬體算力，往用模型創造應用的公司移動。
+<br>台股用鏟子公司極少，因此估值封頂、資金往美國。
+</div>
+<div class="box">「台股用鏟子的公司極少。」 <span class="time">（約 24 分）</span><br>台股仍以硬體供應鏈為主，缺乏模型應用端的大型公司。
+<br>與避風港操作呼應，台股現階段以指數與防禦為主。
+</div>
+<h3>拼故事</h3>
+<ol><li>AI 第一階段錢賺在做鏟子，硬體與算力供應商估值衝高。</li><li>模型成熟後，frontier 模型做難題、便宜開放模型做日常，用量往開放端移動。</li><li>價值往用鏟子的應用端移動，台股因用鏟子公司極少而估值封頂、資金往美國。</li><li>同時 neocloud 與大型業者舉債擴建，CDS 開始押注其債務。</li><li>OpenAI 與 Anthropic 如兩根牙籤撐起骨牌，任一縮手都可能連鎖倒下（轉述）。</li></ol>
+<p><strong>孟恭的態度：</strong>孟恭對 AI 長期方向不悲觀，認為下檔空間不大、記憶體投片與合約價仍強；但他對舉債擴張與監管築牆的姿態保持警戒，主張扣好現金、等催化劑，而非在骨牌風險前追高。</p>
+<p><strong>為什麼這段重要：</strong>常見誤解是 AI 受惠股永遠是硬體供應鏈；這段提醒利潤池會移動，估值方法要跟著換，同時債務鏈的脆弱點在源頭兩家模型公司，不在下游每一家供應商。</p>
+<h2>提及標的與看法</h2><table><tr><th>標的</th><th>看法</th></tr><tr><td data-label="標的">巴菲特</td><td data-label="看法">遺囑逾九成九捐慈善，孟恭三十幾歲才懂他，評價不受節儉觀與科技股部位影響。</td></tr><tr><td data-label="標的">Anthropic</td><td data-label="看法">一度破發後走出；也被批一邊談監管恐懼一邊築合規護城牆。</td></tr><tr><td data-label="標的">亞馬遜</td><td data-label="看法">推出開放模型，用量往開放模型移動的代表。</td></tr><tr><td data-label="標的">Oracle 與軟銀</td><td data-label="看法">債務被 CDS 市場押注，反映 AI 基建舉債疑慮。</td></tr><tr><td data-label="標的">OpenAI</td><td data-label="看法">與 Anthropic 被比喻為撐起 AI 骨牌的兩根牙籤（轉述）。</td></tr><tr><td data-label="標的">0050</td><td data-label="看法">不是軟蛋，是保守底倉搭配激進部位的工具。</td></tr><tr><td data-label="標的">電信與資安族群</td><td data-label="看法">台股避風港，躲藏等回穩再提款運用。</td></tr></table>
+<h2>延伸閱讀：對應到公司</h2><p>這是產業地圖，不是買進名單。</p>
+<h3>主題一：巴菲特遺囑——財富的意義是選擇自由</h3><table><tr><th>環節</th><th>在做什麼</th><th>美股代表</th><th>台股代表</th></tr><tr><td data-label="環節">長期投資典範</td><td data-label="在做什麼">以長期持有與慈善捐贈定義財富的選擇自由</td><td data-label="美股代表">波克夏（推論）</td><td data-label="台股代表">—</td></tr><tr><td data-label="環節">保守底倉工具</td><td data-label="在做什麼">以大盤 ETF 當保守部位，搭配激進部位操作</td><td data-label="美股代表">—</td><td data-label="台股代表">0050</td></tr></table>
+<h3>主題二：台股破底無量——沒賣壓，更沒買盤</h3><table><tr><th>環節</th><th>在做什麼</th><th>美股代表</th><th>台股代表</th></tr><tr><td data-label="環節">避風港族群</td><td data-label="在做什麼">電信與資安防禦性股票，市況差時躲藏等回穩</td><td data-label="美股代表">—</td><td data-label="台股代表">電信、資安族群（推論）</td></tr><tr><td data-label="環節">小型股流動性風險</td><td data-label="在做什麼">百億以下市值、買盤薄，投資人自己是最大主力</td><td data-label="美股代表">—</td><td data-label="台股代表">中小型股（推論）</td></tr></table>
+<h3>主題三：做鏟子轉用鏟子——AI 價值移動與債務骨牌</h3><table><tr><th>環節</th><th>在做什麼</th><th>美股代表</th><th>台股代表</th></tr><tr><td data-label="環節">frontier 模型</td><td data-label="在做什麼">尖端模型負責最難任務，也是資本支出骨牌的源頭</td><td data-label="美股代表">OpenAI、Anthropic</td><td data-label="台股代表">—</td></tr><tr><td data-label="環節">開放模型與雲端</td><td data-label="在做什麼">推出開放模型承接日常用量，用量往便宜端移動</td><td data-label="美股代表">亞馬遜</td><td data-label="台股代表">—</td></tr><tr><td data-label="環節">neocloud 與舉債擴建</td><td data-label="在做什麼">舉債建 AI 資料中心，債務被 CDS 市場押注</td><td data-label="美股代表">Oracle、軟銀</td><td data-label="台股代表">—</td></tr><tr><td data-label="環節">做鏟子硬體供應鏈</td><td data-label="在做什麼">賣硬體與算力，估值封頂、資金往美國流</td><td data-label="美股代表">—</td><td data-label="台股代表">AI 硬體供應鏈（推論）</td></tr></table>
+<h2>把點連成線</h2>
+<h3>A. 一條主軸</h3><p>本集一條主軸是選擇權與流動性：巴菲特把財富定義為選擇自由，台股中小股的困境是失去出場的選擇，AI 產業的價值則從賣工具者移向能選擇用什麼模型賺錢的人；三段都在講誰握有選擇權、誰被卡住。</p>
+<h3>B. 瓶頸 → 解法 → 新瓶頸</h3><ul><li>瓶頸是台股買盤乾涸，解法是躲進電信資安避風港並以指數為主，新瓶頸是回穩時提款再進場的時機判斷，受惠者是保留現金者、受害者是套牢小型股者，正在進行中。</li><li>瓶頸是硬體估值封頂，解法是價值往用鏟子的應用端移動，新瓶頸是台股缺乏用鏟子的大型公司，資金往美國流，受惠者是美國模型與應用公司，正在進行中。</li><li>瓶頸是 AI 舉債擴建的債務鏈，解法靠 OpenAI 與 Anthropic 持續投入撐住訂單，新瓶頸是任一家縮手就骨牌倒下，受害者是 neocloud 與供應鏈，屬於預測風險。</li><li>瓶頸是傳承剝奪成就感，解法是給孩子留挑戰而非買齊一切，新瓶頸是拿捏給多少的尺度，受惠者是能自己建立選擇自由的下一代，屬於長期課題。</li></ul>
+<h3>D. 如果成立，還必須看到什麼？</h3>
+<p>核心判斷是 AI 價值從做鏟子轉向用鏟子、台股硬體估值封頂，同時債務骨牌的源頭在兩家大型模型公司。</p>
+<ul><li>開放模型的用量與應用端收入持續成長，而非只停在便宜試用。</li><li>OpenAI 與 Anthropic 的資本支出承諾不縮減，neocloud 債務不爆發違約。</li><li>台股資金持續往美國移動，硬體股估值倍數不再擴張。</li></ul>
+<p>反證條件是：若大型模型公司大幅縮減資本支出或募資失敗、CDS 價格急升並出現實際違約，或台股出現大型用鏟子公司帶動估值重估，則本集判斷需要修正。</p>
+<h2>用數字看懂</h2>
+<h3>遺囑留給家人多少？占比只有約千分之一</h3>
+<table><tr><th>項目</th><th>金額（美元）</th><th>占總資產</th></tr><tr><td data-label="項目">總資產</td><td data-label="金額（美元）">約 1600 億</td><td data-label="占總資產">100%</td></tr><tr><td data-label="項目">妻子信託</td><td data-label="金額（美元）">1 億</td><td data-label="占總資產">0.0625%</td></tr><tr><td data-label="項目">子女各</td><td data-label="金額（美元）">2000 萬</td><td data-label="占總資產">0.0125%</td></tr><tr><td data-label="項目">孫子女各</td><td data-label="金額（美元）">50 萬</td><td data-label="占總資產">0.0003125%</td></tr></table>
+<ul><li>妻子信託占比：1 億 ÷ 1600 億＝0.0625%。</li><li>若子女以三人、孫子女以若干人粗估，家族合計約 1.65 億美元上下，約占 0.103%。</li><li>捐作慈善逾 99%，與家族合計約 0.1% 相互對照，量級一致。</li></ul>
+<p><strong>如何解讀：</strong>數字顯示留給家人的不是比例問題而是量級問題：即使金額對一般人巨大，占總資產僅約千分之一，孟恭用它說明自由靠自己建立。</p>
+<p class="meta">總資產約一千六百億美元為節目與媒體報導數字，家族分配金額經自由時報報導核對。</p>
+<h3>開放模型便宜多少？日常用量成本差距</h3>
+<table><tr><th>模型類型</th><th>單位成本（美元，二手）</th><th>適合任務</th></tr><tr><td data-label="模型類型">frontier 尖端模型</td><td data-label="單位成本（美元，二手）">約 80</td><td data-label="適合任務">最難的推理任務</td></tr><tr><td data-label="模型類型">開放模型</td><td data-label="單位成本（美元，二手）">約 16</td><td data-label="適合任務">日常大量工作</td></tr></table>
+<ul><li>成本比：80 ÷ 16＝5 倍，開放模型約為尖端模型的五分之一。</li><li>若日常任務占用量八成，改用開放模型可省下約六成四的總成本（0.8×80%）。</li><li>用量往開放端移動，是成本結構而非單純偏好的結果。</li></ul>
+<p><strong>如何解讀：</strong>五倍成本差解釋了分工：難題用尖端、日常用開放，用鏟子公司的利潤來自把便宜算力變成服務收入。</p>
+<p class="meta">節目以尖端模型與開放模型的單位成本對照說明用量移動，確切定價屬二手轉述（待查）。</p>
+<h2>練習題</h2>
+<div class="box"><strong>1.</strong> 某人資產一千六百億美元，留給家人合計一點六五億美元，占比是多少？若捐出百分之九十九，捐贈金額約多少？<br><strong>答：</strong>占比＝1.65÷1600＝0.103%；捐贈＝1600×99%＝1584 億美元。家族占比約千分之一，與逾九成九捐贈的量級一致。</div>
+<div class="box"><strong>2.</strong> 日常任務每月用量成本用尖端模型要八十萬美元，改用五分之一價格的開放模型，每月省多少？一年省多少？<br><strong>答：</strong>開放模型成本＝80×（16÷80）＝16 萬美元，每月省 64 萬美元，一年省 64×12＝768 萬美元。</div>
+<h2>後續追蹤</h2><table><tr><th>#</th><th>指標</th><th>門檻</th><th>到期</th><th>資料來源</th><th>節目觀點</th><th>信心</th></tr><tr><td data-label="#">1</td><td data-label="指標">台股成交量與中小股買盤是否回流</td><td data-label="門檻">量能回到狂潮期水準且中小股不再幾張砸盤＝流動性修復；持續破底無量＝繼續躲避風港</td><td data-label="到期">未來數週盤勢觀察</td><td data-label="資料來源">證交所成交量與類股表現</td><td data-label="節目觀點">破底無量、買盤乾涸，先以指數與避風港為主</td><td data-label="信心">中</td></tr><tr><td data-label="#">2</td><td data-label="指標">OpenAI 與 Anthropic 資本支出與募資動向</td><td data-label="門檻">持續投入且募資順利＝骨牌暫穩；任一家縮手或募資失敗＝連鎖風險升高</td><td data-label="到期">依公司公告與募資消息</td><td data-label="資料來源">公司公告與主要媒體（二手）</td><td data-label="節目觀點">兩根牙籤撐起骨牌，任一縮手就可能倒下（轉述）</td><td data-label="信心">中</td></tr><tr><td data-label="#">3</td><td data-label="指標">neocloud 與 Oracle、軟銀 CDS 價格</td><td data-label="門檻">CDS 回落＝債務疑慮降溫；急升或出現違約＝骨牌風險成真</td><td data-label="到期">持續觀察信用市場</td><td data-label="資料來源">信用市場報價與媒體報導（二手）</td><td data-label="節目觀點">CDS 已開始押注 AI 舉債擴張的債務</td><td data-label="信心">中低</td></tr><tr><td data-label="#">4</td><td data-label="指標">開放模型用量與應用端收入成長</td><td data-label="門檻">用量與收入同步成長＝用鏟子趨勢成立；只便宜沒收入＝價值移動未完成</td><td data-label="到期">依雲端業者財報季</td><td data-label="資料來源">亞馬遜等公司財報與法說</td><td data-label="節目觀點">用量往開放模型移動，價值從做鏟子轉向用鏟子</td><td data-label="信心">中</td></tr></table>
+<h2>小測驗：答案與詳解</h2>
+<h3>1. 孟恭說有錢的價值是什麼？</h3><ul>
+<li><strong>答案：</strong>選擇的自由與彈性。</li>
+<li><strong>詳解：</strong>回主題一名詞卡「選擇自由」：財富讓人不被單一選項卡住，而非消費排場。</li>
+<li><strong>常見錯誤：</strong>誤以為有錢等於買得起奢侈品，忽略不被迫的價值。</li>
+</ul>
+<h3>2. 台股中小股現在的主要問題是賣壓太大嗎？</h3><ul>
+<li><strong>答案：</strong>不是，賣壓不大，問題是買盤乾涸、流動性消失。</li>
+<li><strong>詳解：</strong>回主題二放回原句：賣壓沒了，可是也沒有買盤，幾張賣單就砸盤。</li>
+<li><strong>常見錯誤：</strong>把無量下跌誤讀為跌完了、可以立刻接刀。</li>
+</ul>
+<h3>3. 做鏟子轉用鏟子是什麼意思？</h3><ul>
+<li><strong>答案：</strong>AI 利潤池從賣硬體算力，往用模型創造應用收入的公司移動。</li>
+<li><strong>詳解：</strong>回主題三名詞卡「用鏟子」：frontier 做難題、開放模型做日常，台股用鏟子公司極少。</li>
+<li><strong>常見錯誤：</strong>以為 AI 受惠永遠只有硬體供應鏈，忽略利潤池移動。</li>
+</ul>
+<h2>附錄：財務口徑與算式</h2>
+<h3>巴菲特遺囑分配（節目與自由時報報導，2026-12）</h3>
+<table><tr><th>項目</th><th>數字</th></tr><tr><td data-label="項目">總資產</td><td data-label="數字">約 1600 億美元</td></tr><tr><td data-label="項目">捐作慈善</td><td data-label="數字">逾 99%</td></tr><tr><td data-label="項目">妻子信託</td><td data-label="數字">1 億美元</td></tr><tr><td data-label="項目">子女各</td><td data-label="數字">2000 萬美元</td></tr><tr><td data-label="項目">孫子女各</td><td data-label="數字">50 萬美元</td></tr></table>
+<p class="meta">家族合計粗估約 1.65 億美元，占總資產約 0.103%；人數假設不同會讓合計略有出入，量級不變。</p>
+<h2>本集金句</h2><div class="box">有錢是選擇的自由與彈性。</div>
+<h2>資料來源與聲明</h2>
+<ul><li><a href="https://player.soundon.fm/p/954689a5-3096-43a4-a80b-7810b219cef3/episodes/513483f6-153d-487f-9f82-44dd31bfe0e0">Gooaye 股癌 EP723 節目頁面（2026-12-16）</a></li><li><a href="https://ec.ltn.com.tw/article/breakingnews/5672855">自由時報：巴菲特遺囑數字報導（2026-12）</a></li></ul>
+<h3>待查事項</h3><ul><li>Ergo 等開放模型確切定價為節目二手轉述，未逐項核對官方定價頁（待查）。</li><li>Eisman 兩根牙籤估計與原話出處為轉述，未找到原始訪談全文核對（待查）。</li><li>本集無三家獨立筆記可比對，初版僅依自行 ASR 轉錄逐字稿，隔天重做時再補筆記比對（待查）。</li><li>CDS 押注 neocloud 與軟銀、Oracle 債務的具體價格與規模未核實（待查）。</li></ul>
+<p>本講義為產業學習整理，內容包含節目觀點、公開資料與整理者推估，不構成任何投資建議；公司地圖與追蹤清單不是買賣名單。</p>
+<script>(function(){var b=document.getElementById('theme-toggle');function label(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀️ 淺色':'🌙 深色';b.setAttribute('aria-pressed',d?'true':'false');}label();b.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark';var n=d?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('gooaye-theme',n);}catch(e){}label();});})();</script><script>(function(){var levels=['small','medium','large','xlarge'],labels=['小','中','大','特大'];var cur=document.documentElement.getAttribute('data-font');var i=levels.indexOf(cur);if(i<0)i=1;var minus=document.getElementById('font-minus'),plus=document.getElementById('font-plus'),label=document.getElementById('font-label');function apply(){document.documentElement.setAttribute('data-font',levels[i]);label.textContent=labels[i];minus.disabled=i===0;plus.disabled=i===levels.length-1;try{localStorage.setItem('random-notes-font',levels[i]);}catch(e){}}minus.addEventListener('click',function(){if(i>0){i--;apply();}});plus.addEventListener('click',function(){if(i<levels.length-1){i++;apply();}});apply();})();</script></body></html>
